@@ -1,0 +1,453 @@
+
+
+Starting Toontown...
+Current time: Sun Aug  2 05:08:33 2026 Pacific Standard Time
+sys.path =  ['B:\\open-toontown-develop', 'B:\\Panda3D-1.11.0-x64\\python\\python39.zip', 'B:\\Panda3D-1.11.0-x64', 'B:\\Panda3D-1.11.0-x64\\python\\DLLs', 'B:\\Panda3D-1.11.0-x64\\python\\lib', 'B:\\Panda3D-1.11.0-x64\\python', 'B:\\Panda3D-1.11.0-x64\\bin', 'B:\\Panda3D-1.11.0-x64\\python\\lib\\site-packages']
+sys.argv =  ['B:\\open-toontown-develop\\toontown\\launcher\\QuickStartLauncher.py']
+:08-02-2026 05:08:33 Launcher: isTestServer: 0
+:08-02-2026 05:08:33 Launcher: Game Server 127.0.0.1
+:08-02-2026 05:08:33 Launcher: Starting Disney's Toontown Online... 
+:08-02-2026 05:08:33 Launcher: foreground: Launcher now operating in foreground
+useTTSpecificLogin=True
+:08-02-2026 05:08:33 Launcher: maybeStartGame: starting game
+:08-02-2026 05:08:33 Launcher: Starting Toontown...
+:08-02-2026 05:08:33 Launcher: background: Launcher now operating in background
+ToontownStart: Polling for game2 to finish...
+ToontownStart: Game2 is finished.
+ToontownStart: Starting the game.
+ToontownStart: setting default font
+:08-02-2026 05:08:33 Launcher: setting panda error code to 7
+:08-02-2026 05:08:33 PandaSoundFix: installed empty-NodePath guard on SfxPlayer.setFinalVolume
+Known pipe types:
+  wglGraphicsPipe
+(2 aux display modules not yet loaded.)
+:08-02-2026 05:08:33 ToonBase: Default graphics pipe is wglGraphicsPipe (OpenGL).
+:08-02-2026 05:08:33 ToonBase: Successfully opened window of type wglGraphicsWindow (OpenGL)
+:08-02-2026 05:08:33 ShowBase: __dev__ == False
+:08-02-2026 05:08:33 ShowBase: __astron__ == True
+:08-02-2026 05:08:33 Launcher: setting panda error code to 11
+:08-02-2026 05:08:33 :prc(warning): changing default value for ConfigVariable inactivity-timeout from '0.0' to '300.0'.
+:08-02-2026 05:08:33 HangWatchdog: Installed client main-loop hang watchdog.
+:08-02-2026 05:08:33 Launcher: setting panda error code to 0
+ToontownStart: Loading default gui sounds
+ToontownStart: serverVersion:  sv1.0.47.38
+:08-02-2026 05:08:33 Loader: starting bulk load of block 'init'
+:08-02-2026 05:08:34 ToonAnimUserRegistry: Loaded 6 custom Toon animation bindings from B:\open-toontown-develop\custom_toon_anims.json
+:08-02-2026 05:08:35 OTPClientRepository: Using connect method 'net'
+:08-02-2026 05:08:35 Launcher: getRegistry ('DEPLOYMENT', None)
+:08-02-2026 05:08:35 Launcher: checking env
+:08-02-2026 05:08:35 Launcher: getRegistry ('GAME_DEPLOYMENT', None)
+:08-02-2026 05:08:35 Launcher: checking env
+:08-02-2026 05:08:35 OTPClientRepository: reg_deployment=
+:08-02-2026 05:08:35 OTPClientRepository: Using game server name/password.
+:08-02-2026 05:08:35 OTPClientRepository: loginInterface: LoginAstronAccount
+:08-02-2026 05:08:35 Launcher: getNeedPwForSecretKey using tt-specific-login
+:08-02-2026 05:08:35 Launcher: getParentPasswordSet using tt-specific-login
+:08-02-2026 05:08:35 Loader: At end of block 'init', expected 138, loaded 8, duration=1.7922861
+:08-02-2026 05:08:35 OTPClientRepository: Connecting to gameserver directly (no proxy).
+:08-02-2026 05:08:35 OTPClientRepository: Connecting to //127.0.0.1:7198 via NET interface.
+:08-02-2026 05:08:35 Launcher: Setting Disconnect Details normal
+:08-02-2026 05:08:35 Launcher: cleanup: cleaning up Launcher
+:08-02-2026 05:08:35 Launcher: Stopping mini task manager.
+:08-02-2026 05:09:45 LoginScreen: Login response return code 0
+:08-02-2026 05:09:45 LoginScreen: Notify clock adjusted by 0:00 (and timezone adjusted by 0.0 hours) to synchronize with server.
+:08-02-2026 05:09:45 LoginScreen: Login response return code 0
+:08-02-2026 05:09:45 OTPClientRepository: *** ACCOUNT INFO ***
+:08-02-2026 05:09:45 OTPClientRepository: username: landonstest
+:08-02-2026 05:09:45 OTPClientRepository: shard list ready: 1 of 1 district(s) available
+:08-02-2026 05:09:47 StateData: AvatarChooser.enter
+:08-02-2026 05:09:47 DisplayOptions: settingsFullScreen = False, embedded = False width=1600 height=900
+:08-02-2026 05:09:47 StateData: calling self.displayOptions.restrictToEmbedded(False)
+:08-02-2026 05:09:57 OTPClientRepository: ================
+:08-02-2026 05:09:57 OTPClientRepository: Chose avatar id: 100000821
+:08-02-2026 05:09:57 OTPClientRepository: Chose avatar name: Little Dizzentwist
+:08-02-2026 05:09:57 OTPClientRepository: ================
+:08-02-2026 05:09:58 Loader: starting bulk load of block 'localAvatarPlayGame'
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+OnscreenText.configure: mayChange == 0
+local
+:08-02-2026 05:09:59 NewsPageButtonManager(warning): Should not get here. NewsPageButtonManager.exitOff
+:08-02-2026 05:10:00 OTPClientRepository: Entering shard 403000001
+:08-02-2026 05:10:00 TimeManager: Clock sync: TimeManager.announceGenerate
+:08-02-2026 05:10:00 NewsManager: setHolidayId: Starting Holiday 113
+:08-02-2026 05:10:00 ToontownTimeManager(warning): error parsing date string=
+:08-02-2026 05:10:00 InGameNewsMgr: latestIssue=2026-08-02 05:10:00.320026-07:00
+cpu info: AuthenticAMD|AMD Ryzen 7 5700X 8-Core Processor             |10620690|0|3.600,3.600|8,16 cpus
+:08-02-2026 05:10:01 OTPClientRepository: No sync from TimeManager.
+:08-02-2026 05:10:01 OTPClientRepository: gotTimeSync
+:08-02-2026 05:10:01 Loader: At end of block 'localAvatarPlayGame', expected 400, loaded 9, duration=2.9072955000000036
+:08-02-2026 05:10:01 Loader: starting bulk load of block 'hood'
+:08-02-2026 05:10:02 OTPClientRepository: Got avatar details for 100000578, code = 0.
+:08-02-2026 05:10:02 OTPClientRepository: Got avatar details for 100000714, code = 0.
+:08-02-2026 05:10:02 OTPClientRepository: Got avatar details for 100000579, code = 0.
+:08-02-2026 05:10:02 TimeManager: Clock sync roundtrip took 1855.843 ms
+:08-02-2026 05:10:02 TimeManager: AI time delta is -0:02 from server delta
+:08-02-2026 05:10:02 TimeManager: Local clock uncertainty +/- 0.928 s
+:08-02-2026 05:10:03 DistributedToon: calling LocalAvatar.startchat
+:08-02-2026 05:10:03 Loader: At end of block 'hood', expected 8, loaded 5, duration=2.1610575000000125
+:08-02-2026 05:10:06 Teleport(debug): teleportInDone: walk
+:08-02-2026 05:10:07 DistributedToon: Suggesting resync for 100000712, with discrepency 0.22988510000000417; local time is 94.0644539 and server time is 98.3333316.
+:08-02-2026 05:10:08 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:08 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:08 Teleport(debug): friend 100000579 in friendsMap
+:08-02-2026 05:10:08 Teleport(debug): friend 100000579 in friendsMap
+:08-02-2026 05:10:08 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:08 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:09 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:09 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:10 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:10 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:10 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:10 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:11 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:11 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:11 DistributedToon: Suggesting resync for 100000713, with discrepency 0.24988780000001043; local time is 97.74400299999999 and server time is 102.01288069999998.
+:08-02-2026 05:10:11 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:11 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:12 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:12 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:12 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:12 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:12 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:12 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:12 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:12 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:12 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:12 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:12 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:12 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:13 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:13 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:13 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:13 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:14 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:14 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:14 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:14 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:14 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:14 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:14 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:14 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:15 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:15 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:15 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:15 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:16 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:16 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:16 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:16 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:16 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:16 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:16 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:16 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:16 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:16 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:16 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:16 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:17 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:17 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:17 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:17 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:17 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:17 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:18 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:18 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:18 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:18 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:18 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:18 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:18 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:18 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:19 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:19 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:19 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:19 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:19 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:19 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:19 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:19 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:20 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:20 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:20 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:20 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:20 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:20 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:21 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:21 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:21 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:21 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:21 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:21 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:21 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:21 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:21 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:21 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:22 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:22 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:22 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:22 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:22 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:22 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:22 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:22 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:22 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:22 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:23 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:23 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:23 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:23 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:23 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:23 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:23 Teleport(debug): friend 100000714 in friendsMap
+:08-02-2026 05:10:23 Teleport(debug): friend 100000714 in friendsMap
+:08-02-2026 05:10:23 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:23 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:24 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:24 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:24 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:24 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:24 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:24 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:24 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:24 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:25 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:25 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:25 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:25 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:25 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:25 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:25 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:25 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:26 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:31 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:31 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:32 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:32 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:32 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:32 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+:08-02-2026 05:10:32 Teleport(debug): friend 100000578 in friendsMap
+:08-02-2026 05:10:32 OTPClientRepository(warning): Asked to update non-existent DistObj 100000578and failed to find it
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx
+Assertion failed: thread != nullptr at line 67 of C:\Users\Owner\Documents\Git\OpenToontown\panda3d\panda\src\pipeline\threadWin32Impl.cxx

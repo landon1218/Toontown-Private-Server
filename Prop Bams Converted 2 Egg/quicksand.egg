@@ -1,0 +1,45 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\quicksand.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\quicksand.bam'"
+}
+<VertexPool> quicksand.egg {
+  <Vertex> 0 {
+    1 1 4.43803993555036e-10
+    <UV> { 0.882812976837158 0.515625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 1 {
+    -1 1 4.43803993555036e-10
+    <UV> { 0.992187976837158 0.515625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 2 {
+    1 -1 -4.43803993555036e-10
+    <UV> { 0.882812976837158 0.734375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 3 {
+    -1 -1 -4.43803993555036e-10
+    <UV> { 0.992187976837158 0.734375 }
+    <RGBA> { 1 1 1 1 }
+  }
+}
+<Group> quicksand {
+  <Dart> { structured }
+  <Group> joint_quicksand {
+    <DCS> { local }
+    <Polygon> {
+      <Scalar> alpha { blend }
+      <VertexRef> { 0 1 2 <Ref> { quicksand.egg } }
+    }
+    <Polygon> {
+      <Scalar> alpha { blend }
+      <VertexRef> { 2 1 3 <Ref> { quicksand.egg } }
+    }
+  }
+  <Joint> quicksand {
+    <Joint> joint_quicksand {
+    }
+  }
+}

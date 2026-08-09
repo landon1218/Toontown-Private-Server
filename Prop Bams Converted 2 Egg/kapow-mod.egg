@@ -1,0 +1,118 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\kapow-mod.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\kapow-mod.bam'"
+}
+<VertexPool> kapow-mod.egg {
+  <Vertex> 0 {
+    6.5134801864624 0 -2.29713988304138
+    <UV> { 0.484375 0.515625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 1 {
+    6.5134801864624 0 4.79715013504028
+    <UV> { 0.484375 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 2 {
+    -6.5134801864624 0 -2.29713988304138
+    <UV> { 0.015625 0.515625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 3 {
+    -6.5134801864624 0 4.79715013504028
+    <UV> { 0.015625 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 4 {
+    0.175395995378494 -0.594990015029907 0.99731707572937
+    <UV> { 0.984375 0.015625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 5 {
+    0.175395995378494 -0.594990015029907 1.5072900056839
+    <UV> { 0.984375 0.234375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 6 {
+    -0.175395995378494 -0.594990015029907 0.99731707572937
+    <UV> { 0.515625 0.015625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 7 {
+    -0.175395995378494 -0.594990015029907 1.5072900056839
+    <UV> { 0.515625 0.234375 }
+    <RGBA> { 1 1 1 1 }
+  }
+}
+<Group> kapow {
+  <Dart> { structured }
+  <Group> joint_explosion {
+    <DCS> { local }
+    <Transform> {
+      <Scale> { 5.21079015731812 1.47889995574951 3.54713988304138 }
+      <Translate> { 0 0 1.25 }
+    }
+    <Group> explosion {
+      <Scalar> alpha { dual }
+      <Polygon> {
+        <VertexRef> { 0 1 2 <Ref> { kapow-mod.egg } }
+      }
+      <Polygon> {
+        <VertexRef> { 2 1 3 <Ref> { kapow-mod.egg } }
+      }
+    }
+  }
+  <Group> joint_lettering {
+    <DCS> { local }
+    <Transform> {
+      <Scale> { 0.140316992998123 1.2807400226593 0.254987001419067 }
+      <Translate> { 0 -0.594990015029907 1.25231003761292 }
+    }
+    <Group> letters {
+      <Scalar> alpha { dual }
+      <Polygon> {
+        <VertexRef> { 4 5 6 <Ref> { kapow-mod.egg } }
+      }
+      <Polygon> {
+        <VertexRef> { 6 5 7 <Ref> { kapow-mod.egg } }
+      }
+    }
+  }
+  <Joint> joint_explosion {
+    <Transform> {
+      <Matrix4> {
+        5.21079008204707 0 0 0
+        0 1.47889992136201 0 0
+        0 0 3.5471398606322 0
+        0 0 1.2500000528565 1
+      }
+    }
+    <DefaultPose> {
+      <Matrix4> {
+        5.21079015731812 0 0 0
+        0 1.47889995574951 0 0
+        0 0 3.54713988304138 0
+        0 0 1.25 1
+      }
+    }
+  }
+  <Joint> joint_lettering {
+    <Transform> {
+      <Matrix4> {
+        0.140316986351432 0 0 0
+        0 1.28073997832152 0 0
+        0 0 0.254986993201448 0
+        0 -0.594990032922311 1.25231000620703 1
+      }
+    }
+    <DefaultPose> {
+      <Matrix4> {
+        0.140316992998123 0 0 0
+        0 1.2807400226593 0 0
+        0 0 0.254987001419067 0
+        0 -0.594990015029907 1.25231003761292 1
+      }
+    }
+  }
+}

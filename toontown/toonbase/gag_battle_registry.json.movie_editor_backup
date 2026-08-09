@@ -1,0 +1,1728 @@
+{
+  "description": "Editable gag battle balance registry. The legacy Python tables still provide fallbacks; values here override them after the 9-level gag expansion.",
+  "inserted_level_indexes": [
+    3,
+    5
+  ],
+  "level_count": 9,
+  "placeholder": {
+    "level": 0,
+    "track": "THROW"
+  },
+  "schema": 1,
+  "tracks": {
+    "BOOM": {
+      "can_receive_team_bonus": true,
+      "clears_lure": true,
+      "levels": [
+        {
+          "accuracy": 75,
+          "damage": [
+            6,
+            9
+          ],
+          "icon": "inventory_boom_lv1",
+          "movie": {
+            "animated_prop": "bottlerocket",
+            "camera": "hammer",
+            "damage_frame": 147,
+            "fps": 24.0,
+            "hit_react_anim": "flail",
+            "impact_sound": "firework_explosion_01.ogg",
+            "launch_sound": "firework_whistle_01.ogg",
+            "miss_sound": "",
+            "pre_sound": "BG_firecracker_fuse.ogg",
+            "prop_anim": "bottlerocket",
+            "prop_despawn_frame": 171,
+            "prop_spawn_frame": 11,
+            "prop_swap_frame": 104,
+            "static_prop": "bottlerocket-static",
+            "toon_anim": "firecracker_use",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/tt_large_head_shorts_firecracker_use.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/tt_large_legs_shorts_firecracker_use.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/tt_large_body_shorts_firecracker_use.bam"
+              ]
+            }
+          },
+          "prop": "bottlerocket",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            12,
+            15
+          ],
+          "icon": "inventory_boom_lv2",
+          "movie": {
+            "animated_prop": "sodacan",
+            "camera": "boom-wide",
+            "damage_at_prop_anim_end": 0,
+            "damage_frame": 118,
+            "flight_target": "suit_feet",
+            "fps": 24.0,
+            "fx": [
+              {
+                "burst_count": 1,
+                "cleanup": 1,
+                "detached": 1,
+                "duration": 2.75,
+                "effect": "SodaCanWaterBurst",
+                "emitter": "joint_attachEmitter",
+                "frame": 55,
+                "frame_origin": "animated_prop",
+                "inherit_hpr": 0,
+                "num_particles": 180,
+                "parent": "animated_prop",
+                "repeat_count": 1,
+                "repeat_spacing_frames": 1,
+                "soft_stop": 0.05,
+                "world_relative": 0
+              }
+            ],
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "TL_dynamite.ogg",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "HG_wooden_mallet_pullout.ogg",
+            "prop_anim": "sodacan",
+            "prop_despawn_frame": 120,
+            "prop_spawn_frame": 4,
+            "prop_swap_frame": 62,
+            "release_prop_to_world": 1,
+            "static_prop": "sodacan-static",
+            "toon_anim": "toss"
+          },
+          "prop": "shakensoda",
+          "skill": 30,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            21,
+            26
+          ],
+          "icon": "inventory_boom_lv3",
+          "movie": {
+            "animated_prop": "bottlerocket",
+            "camera": "hammer",
+            "damage_frame": 147,
+            "fps": 24.0,
+            "hit_react_anim": "flail",
+            "impact_sound": "firework_explosion_01.ogg",
+            "launch_sound": "firework_whistle_01.ogg",
+            "miss_sound": "",
+            "pre_sound": "BG_firecracker_fuse.ogg",
+            "prop_anim": "bottlerocket",
+            "prop_despawn_frame": 171,
+            "prop_spawn_frame": 11,
+            "prop_swap_frame": 104,
+            "static_prop": "bottlerocket-static",
+            "toon_anim": "firecracker_use",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/tt_large_head_shorts_firecracker_use.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/tt_large_legs_shorts_firecracker_use.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/tt_large_body_shorts_firecracker_use.bam"
+              ]
+            }
+          },
+          "prop": "gascan",
+          "skill": 200,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {
+            "animated_prop": "",
+            "approach_distance": 5.5,
+            "approach_time": 0.0,
+            "behavior": "standard",
+            "camera": "throw",
+            "damage_frame": 72,
+            "fps": 24.0,
+            "fx": [],
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "AA_tart_only.ogg",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "",
+            "prop_anim": "",
+            "prop_despawn_frame": 89,
+            "prop_spawn_frame": 65,
+            "prop_swap_frame": 0,
+            "release_prop_to_world": 0,
+            "return_delay": 0.0,
+            "return_time": 0.0,
+            "static_prop": "cupcake",
+            "toon_anim": "throw",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/tt_large_head_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_head_shorts_firecracker_use.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/tt_large_legs_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_legs_shorts_firecracker_use.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/tt_large_body_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_body_shorts_firecracker_use.bam"
+              ]
+            }
+          },
+          "prop": "cupcake",
+          "skill": 600,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            36,
+            41
+          ],
+          "icon": "inventory_boom_lv4",
+          "movie": {
+            "animated_prop": "bottlerocket",
+            "camera": "hammer",
+            "damage_frame": 147,
+            "fps": 24.0,
+            "hit_react_anim": "flail",
+            "impact_sound": "firework_explosion_01.ogg",
+            "launch_sound": "firework_whistle_01.ogg",
+            "miss_sound": "",
+            "pre_sound": "BG_firecracker_fuse.ogg",
+            "prop_anim": "bottlerocket",
+            "prop_despawn_frame": 171,
+            "prop_spawn_frame": 11,
+            "prop_swap_frame": 104,
+            "static_prop": "bottlerocket-static",
+            "toon_anim": "firecracker_use",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/tt_large_head_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_head_shorts_firecracker_use.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/tt_large_legs_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_legs_shorts_firecracker_use.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/tt_large_body_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_body_shorts_firecracker_use.bam"
+              ]
+            }
+          },
+          "prop": "explodingpresent",
+          "skill": 1000,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {
+            "animated_prop": "",
+            "approach_distance": 5.5,
+            "approach_time": 0.0,
+            "behavior": "standard",
+            "camera": "throw",
+            "damage_frame": 72,
+            "fps": 24.0,
+            "fx": [],
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "AA_tart_only.ogg",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "",
+            "prop_anim": "",
+            "prop_despawn_frame": 89,
+            "prop_spawn_frame": 65,
+            "prop_swap_frame": 0,
+            "release_prop_to_world": 0,
+            "return_delay": 0.0,
+            "return_time": 0.0,
+            "static_prop": "cupcake",
+            "toon_anim": "throw",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/tt_large_head_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_head_shorts_firecracker_use.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/tt_large_legs_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_legs_shorts_firecracker_use.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/tt_large_body_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_body_shorts_firecracker_use.bam"
+              ]
+            }
+          },
+          "prop": "cupcake",
+          "skill": 1750,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            54,
+            60
+          ],
+          "icon": "inventory_boom_lv5",
+          "movie": {
+            "animated_prop": "bottlerocket",
+            "camera": "hammer",
+            "damage_frame": 147,
+            "fps": 24.0,
+            "hit_react_anim": "flail",
+            "impact_sound": "firework_explosion_01.ogg",
+            "launch_sound": "firework_whistle_01.ogg",
+            "miss_sound": "",
+            "pre_sound": "BG_firecracker_fuse.ogg",
+            "prop_anim": "bottlerocket",
+            "prop_despawn_frame": 171,
+            "prop_spawn_frame": 11,
+            "prop_swap_frame": 104,
+            "static_prop": "bottlerocket-static",
+            "toon_anim": "firecracker_use",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/tt_large_head_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_head_shorts_firecracker_use.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/tt_large_legs_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_legs_shorts_firecracker_use.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/tt_large_body_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_body_shorts_firecracker_use.bam"
+              ]
+            }
+          },
+          "prop": "doublebarrelshotgun",
+          "skill": 2500,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            72,
+            150
+          ],
+          "icon": "inventory_boom_lv6",
+          "movie": {
+            "animated_prop": "bottlerocket",
+            "camera": "hammer",
+            "damage_frame": 147,
+            "fps": 24.0,
+            "hit_react_anim": "flail",
+            "impact_sound": "firework_explosion_01.ogg",
+            "launch_sound": "firework_whistle_01.ogg",
+            "miss_sound": "",
+            "pre_sound": "BG_firecracker_fuse.ogg",
+            "prop_anim": "bottlerocket",
+            "prop_despawn_frame": 171,
+            "prop_spawn_frame": 11,
+            "prop_swap_frame": 104,
+            "static_prop": "bottlerocket-static",
+            "toon_anim": "firecracker_use",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/tt_large_head_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_head_shorts_firecracker_use.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/tt_large_legs_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_legs_shorts_firecracker_use.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/tt_large_body_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_body_shorts_firecracker_use.bam"
+              ]
+            }
+          },
+          "prop": "tntstick",
+          "skill": 7500,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            180,
+            180
+          ],
+          "icon": "inventory_boom_lv7",
+          "movie": {
+            "animated_prop": "bottlerocket",
+            "camera": "hammer",
+            "damage_frame": 147,
+            "fps": 24.0,
+            "hit_react_anim": "flail",
+            "impact_sound": "firework_explosion_01.ogg",
+            "launch_sound": "firework_whistle_01.ogg",
+            "miss_sound": "",
+            "pre_sound": "BG_firecracker_fuse.ogg",
+            "prop_anim": "bottlerocket",
+            "prop_despawn_frame": 171,
+            "prop_spawn_frame": 11,
+            "prop_swap_frame": 104,
+            "static_prop": "bottlerocket-static",
+            "toon_anim": "firecracker_use",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/tt_large_head_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_head_shorts_firecracker_use.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/tt_large_legs_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_legs_shorts_firecracker_use.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/tt_large_body_shorts_firecracker_use.bam",
+                "phase_3.5/models/char/tt_large_body_shorts_firecracker_use.bam"
+              ]
+            }
+          },
+          "prop": "starspangledbanner",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "lure_damage_bonus": false,
+      "lured_backfire": true,
+      "movie_function": "doBooms",
+      "movie_module": "MovieBoom",
+      "role": "custom aoe explosive damage",
+      "track_index": 9,
+      "uses_lure_knockback_bonus": true,
+      "velvet_rope_after_level": 3
+    },
+    "DROP": {
+      "can_receive_team_bonus": true,
+      "clears_lure": false,
+      "levels": [
+        {
+          "accuracy": 50,
+          "damage": [
+            10,
+            10
+          ],
+          "icon": "inventory_flower_pot",
+          "movie": {},
+          "prop": "flowerpot",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 50,
+          "damage": [
+            18,
+            18
+          ],
+          "icon": "inventory_sandbag",
+          "movie": {},
+          "prop": "sandbag",
+          "skill": 20,
+          "target": "single"
+        },
+        {
+          "accuracy": 50,
+          "damage": [
+            30,
+            30
+          ],
+          "icon": "inventory_anvil",
+          "movie": {},
+          "prop": "anvil",
+          "skill": 100,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 300,
+          "target": "single"
+        },
+        {
+          "accuracy": 50,
+          "damage": [
+            45,
+            45
+          ],
+          "icon": "inventory_weight",
+          "movie": {},
+          "prop": "weight",
+          "skill": 500,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 1250,
+          "target": "single"
+        },
+        {
+          "accuracy": 50,
+          "damage": [
+            60,
+            60
+          ],
+          "icon": "inventory_safe_box",
+          "movie": {},
+          "prop": "safe",
+          "skill": 2000,
+          "target": "single"
+        },
+        {
+          "accuracy": 50,
+          "damage": [
+            85,
+            170
+          ],
+          "icon": "inventory_piano",
+          "movie": {},
+          "prop": "piano",
+          "skill": 6000,
+          "target": "single"
+        },
+        {
+          "accuracy": 50,
+          "damage": [
+            180,
+            180
+          ],
+          "icon": "inventory_ship",
+          "movie": {},
+          "prop": "piano",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "movie_function": "doDrops",
+      "movie_module": "MovieDrop",
+      "role": "heavy damage",
+      "track_index": 6,
+      "uses_lure_knockback_bonus": false,
+      "velvet_rope_after_level": 0
+    },
+    "HAMMER": {
+      "can_receive_team_bonus": true,
+      "clears_lure": true,
+      "levels": [
+        {
+          "accuracy": 75,
+          "damage": [
+            6,
+            9
+          ],
+          "icon": "inventory_hammer_lv1",
+          "movie": {},
+          "prop": "toysqueakhammer",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            12,
+            15
+          ],
+          "icon": "inventory_hammer_lv2",
+          "movie": {},
+          "prop": "woodenmallet",
+          "skill": 30,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            21,
+            26
+          ],
+          "icon": "inventory_hammer_lv3",
+          "movie": {},
+          "prop": "carnivalhammer",
+          "skill": 200,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 600,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            36,
+            41
+          ],
+          "icon": "inventory_hammer_lv4",
+          "movie": {},
+          "prop": "sledgehammer",
+          "skill": 1000,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 1750,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            54,
+            60
+          ],
+          "icon": "inventory_hammer_lv5",
+          "movie": {},
+          "prop": "hammer5",
+          "skill": 2500,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            72,
+            150
+          ],
+          "icon": "inventory_hammer_lv6",
+          "movie": {},
+          "prop": "hammer6",
+          "skill": 7500,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            180,
+            180
+          ],
+          "icon": "inventory_hammer_lv7",
+          "movie": {},
+          "prop": "hammer7",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "lure_damage_bonus": false,
+      "miss_hurts_toon": true,
+      "movie_function": "doHammers",
+      "movie_module": "MovieHammer",
+      "role": "custom melee damage",
+      "track_index": 7,
+      "uses_lure_knockback_bonus": true,
+      "velvet_rope_after_level": 3
+    },
+    "HEAL": {
+      "can_receive_team_bonus": false,
+      "clears_lure": false,
+      "levels": [
+        {
+          "accuracy": 70,
+          "damage": [
+            8,
+            10
+          ],
+          "icon": "inventory_feather",
+          "movie": {},
+          "prop": "feather",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 70,
+          "damage": [
+            15,
+            18
+          ],
+          "icon": "inventory_megaphone",
+          "movie": {},
+          "prop": "bullhorn",
+          "skill": 20,
+          "target": "group"
+        },
+        {
+          "accuracy": 70,
+          "damage": [
+            25,
+            30
+          ],
+          "icon": "inventory_lipstick",
+          "movie": {},
+          "prop": "lipstick",
+          "skill": 200,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 500,
+          "target": "single"
+        },
+        {
+          "accuracy": 70,
+          "damage": [
+            40,
+            45
+          ],
+          "icon": "inventory_bamboo_cane",
+          "movie": {},
+          "prop": "bamboocane",
+          "skill": 800,
+          "target": "group"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 1400,
+          "target": "single"
+        },
+        {
+          "accuracy": 70,
+          "damage": [
+            60,
+            70
+          ],
+          "icon": "inventory_pixiedust",
+          "movie": {},
+          "prop": "pixiedust",
+          "skill": 2000,
+          "target": "single"
+        },
+        {
+          "accuracy": 70,
+          "damage": [
+            90,
+            120
+          ],
+          "icon": "inventory_juggling_cubes",
+          "movie": {},
+          "prop": "baton",
+          "skill": 6000,
+          "target": "group"
+        },
+        {
+          "accuracy": 100,
+          "damage": [
+            210,
+            210
+          ],
+          "icon": "inventory_ladder",
+          "movie": {},
+          "prop": "baton",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "movie_function": "doHeals",
+      "movie_module": "MovieHeal",
+      "role": "toonup/support",
+      "track_index": 0,
+      "uses_lure_knockback_bonus": false,
+      "velvet_rope_after_level": 0
+    },
+    "LURE": {
+      "can_receive_team_bonus": false,
+      "clears_lure": false,
+      "levels": [
+        {
+          "accuracy": 50,
+          "damage": [
+            0,
+            0
+          ],
+          "icon": "inventory_1dollarbill",
+          "movie": {},
+          "prop": "1dollar",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 50,
+          "damage": [
+            0,
+            0
+          ],
+          "icon": "inventory_small_magnet",
+          "movie": {},
+          "prop": "smmagnet",
+          "skill": 20,
+          "target": "group"
+        },
+        {
+          "accuracy": 60,
+          "damage": [
+            0,
+            0
+          ],
+          "icon": "inventory_5dollarbill",
+          "movie": {},
+          "prop": "5dollar",
+          "skill": 100,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 450,
+          "target": "single"
+        },
+        {
+          "accuracy": 60,
+          "damage": [
+            0,
+            0
+          ],
+          "icon": "inventory_big_magnet",
+          "movie": {},
+          "prop": "bigmagnet",
+          "skill": 800,
+          "target": "group"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 1400,
+          "target": "single"
+        },
+        {
+          "accuracy": 70,
+          "damage": [
+            0,
+            0
+          ],
+          "icon": "inventory_10dollarbill",
+          "movie": {},
+          "prop": "10dollar",
+          "skill": 2000,
+          "target": "single"
+        },
+        {
+          "accuracy": 70,
+          "damage": [
+            0,
+            0
+          ],
+          "icon": "inventory_hypno_goggles",
+          "movie": {},
+          "prop": "hypnogogs",
+          "skill": 6000,
+          "target": "group"
+        },
+        {
+          "accuracy": 90,
+          "damage": [
+            0,
+            0
+          ],
+          "icon": "inventory_screen",
+          "movie": {},
+          "prop": "hypnogogs",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "movie_function": "doLures",
+      "movie_module": "MovieLure",
+      "role": "control",
+      "track_index": 2,
+      "uses_lure_knockback_bonus": false,
+      "velvet_rope_after_level": 0
+    },
+    "MAGIC": {
+      "can_receive_team_bonus": true,
+      "clears_lure": true,
+      "levels": [
+        {
+          "accuracy": 75,
+          "damage": [
+            6,
+            9
+          ],
+          "icon": "inventory_magic_lv1",
+          "movie": {
+            "animated_prop": "",
+            "camera": "drop",
+            "damage_frame": 95,
+            "fps": 24.0,
+            "hit_react_anim": "flail",
+            "impact_sound": "AA_heal_pixiedust.ogg",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "HG_wooden_mallet_pullout.ogg",
+            "prop_anim": "",
+            "prop_despawn_frame": 97,
+            "prop_spawn_frame": 10,
+            "prop_swap_frame": 0,
+            "static_prop": "bentwand",
+            "toon_anim": "bentwand_cast",
+            "toon_anim_lods": {
+              "head": [
+                "1000"
+              ],
+              "legs": [
+                "1000"
+              ],
+              "torso": [
+                "1000"
+              ]
+            },
+            "toon_anim_paths": {
+              "head": [
+                "phase_5/models/char/head_bentwand_cast.bam"
+              ],
+              "legs": [
+                "phase_5/models/char/legs_bentwand_cast.bam"
+              ],
+              "torso": [
+                "phase_5/models/char/body_bentwand_cast.bam"
+              ]
+            }
+          },
+          "prop": "bentwand",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            12,
+            15
+          ],
+          "icon": "inventory_magic_lv2",
+          "movie": {
+            "animated_prop": "",
+            "camera": "throw",
+            "damage_frame": 36,
+            "fps": 24.0,
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "",
+            "prop_anim": "",
+            "prop_despawn_frame": 72,
+            "prop_spawn_frame": 1,
+            "prop_swap_frame": 0,
+            "static_prop": "",
+            "toon_anim": "throw"
+          },
+          "prop": "cardsqueeze",
+          "skill": 30,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            21,
+            26
+          ],
+          "icon": "inventory_magic_lv3",
+          "movie": {
+            "animated_prop": "",
+            "camera": "throw",
+            "damage_frame": 36,
+            "fps": 24.0,
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "",
+            "prop_anim": "",
+            "prop_despawn_frame": 72,
+            "prop_spawn_frame": 1,
+            "prop_swap_frame": 0,
+            "static_prop": "",
+            "toon_anim": "throw"
+          },
+          "prop": "smokebombs",
+          "skill": 200,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {
+            "animated_prop": "",
+            "camera": "throw",
+            "damage_frame": 36,
+            "fps": 24.0,
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "",
+            "prop_anim": "",
+            "prop_despawn_frame": 72,
+            "prop_spawn_frame": 1,
+            "prop_swap_frame": 0,
+            "static_prop": "",
+            "toon_anim": "throw"
+          },
+          "prop": "cupcake",
+          "skill": 600,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            36,
+            41
+          ],
+          "icon": "inventory_magic_lv4",
+          "movie": {
+            "animated_prop": "",
+            "camera": "throw",
+            "damage_frame": 36,
+            "fps": 24.0,
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "",
+            "prop_anim": "",
+            "prop_despawn_frame": 72,
+            "prop_spawn_frame": 1,
+            "prop_swap_frame": 0,
+            "static_prop": "",
+            "toon_anim": "throw"
+          },
+          "prop": "rabbitinhat",
+          "skill": 1000,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {
+            "animated_prop": "",
+            "camera": "throw",
+            "damage_frame": 36,
+            "fps": 24.0,
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "",
+            "prop_anim": "",
+            "prop_despawn_frame": 72,
+            "prop_spawn_frame": 1,
+            "prop_swap_frame": 0,
+            "static_prop": "",
+            "toon_anim": "throw"
+          },
+          "prop": "cupcake",
+          "skill": 1750,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            54,
+            60
+          ],
+          "icon": "inventory_magic_lv5",
+          "movie": {
+            "animated_prop": "",
+            "camera": "throw",
+            "damage_frame": 36,
+            "fps": 24.0,
+            "hit_react_anim": "pie-small-react",
+            "impact_sound": "",
+            "launch_sound": "",
+            "miss_sound": "",
+            "pre_sound": "",
+            "prop_anim": "",
+            "prop_despawn_frame": 72,
+            "prop_spawn_frame": 1,
+            "prop_swap_frame": 0,
+            "static_prop": "",
+            "toon_anim": "throw"
+          },
+          "prop": "trickmirror",
+          "skill": 2500,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            72,
+            150
+          ],
+          "icon": "inventory_magic_lv6",
+          "movie": {},
+          "prop": "vanishingbox",
+          "skill": 7500,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            180,
+            180
+          ],
+          "icon": "inventory_magic_lv7",
+          "movie": {},
+          "prop": "grandfinale",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "lure_damage_bonus": false,
+      "movie_function": "doMagics",
+      "movie_module": "MovieMagic",
+      "role": "custom support/low damage",
+      "track_index": 8,
+      "uses_lure_knockback_bonus": true,
+      "velvet_rope_after_level": 3
+    },
+    "SOUND": {
+      "can_receive_team_bonus": true,
+      "clears_lure": true,
+      "levels": [
+        {
+          "accuracy": 95,
+          "damage": [
+            3,
+            4
+          ],
+          "icon": "inventory_bikehorn",
+          "movie": {},
+          "prop": "bikehorn",
+          "skill": 0,
+          "target": "group"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            5,
+            7
+          ],
+          "icon": "inventory_whistle",
+          "movie": {},
+          "prop": "whistle",
+          "skill": 40,
+          "target": "group"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            9,
+            11
+          ],
+          "icon": "inventory_bugle",
+          "movie": {},
+          "prop": "bugle",
+          "skill": 200,
+          "target": "group"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 600,
+          "target": "single"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            14,
+            16
+          ],
+          "icon": "inventory_aoogah",
+          "movie": {},
+          "prop": "aoogah",
+          "skill": 1000,
+          "target": "group"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 1750,
+          "target": "single"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            19,
+            21
+          ],
+          "icon": "inventory_elephant",
+          "movie": {},
+          "prop": "elephant",
+          "skill": 2500,
+          "target": "group"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            25,
+            50
+          ],
+          "icon": "inventory_fog_horn",
+          "movie": {},
+          "prop": "foghorn",
+          "skill": 7500,
+          "target": "group"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            90,
+            90
+          ],
+          "icon": "inventory_opera_singer",
+          "movie": {},
+          "prop": "singing",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "movie_function": "doSounds",
+      "movie_module": "MovieSound",
+      "role": "aoe damage",
+      "track_index": 3,
+      "uses_lure_knockback_bonus": false,
+      "velvet_rope_after_level": 0
+    },
+    "SQUIRT": {
+      "can_receive_team_bonus": true,
+      "clears_lure": true,
+      "levels": [
+        {
+          "accuracy": 95,
+          "damage": [
+            3,
+            4
+          ],
+          "icon": "inventory_squirt_flower",
+          "movie": {},
+          "prop": "flower",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            6,
+            8
+          ],
+          "icon": "inventory_glass_of_water",
+          "movie": {},
+          "prop": "waterglass",
+          "skill": 10,
+          "target": "single"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            10,
+            12
+          ],
+          "icon": "inventory_water_gun",
+          "movie": {},
+          "prop": "waterballoon",
+          "skill": 50,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 225,
+          "target": "single"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            18,
+            21
+          ],
+          "icon": "inventory_seltzer_bottle",
+          "movie": {},
+          "prop": "bottle",
+          "skill": 400,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 1200,
+          "target": "single"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            27,
+            30
+          ],
+          "icon": "inventory_firehose",
+          "movie": {},
+          "prop": "firehose",
+          "skill": 2000,
+          "target": "single"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            36,
+            80
+          ],
+          "icon": "inventory_storm_cloud",
+          "movie": {},
+          "prop": "stormcloud",
+          "skill": 6000,
+          "target": "single"
+        },
+        {
+          "accuracy": 95,
+          "damage": [
+            105,
+            105
+          ],
+          "icon": "inventory_geyser",
+          "movie": {},
+          "prop": "stormcloud",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "movie_function": "doSquirts",
+      "movie_module": "MovieSquirt",
+      "role": "single damage",
+      "track_index": 5,
+      "uses_lure_knockback_bonus": true,
+      "velvet_rope_after_level": 3
+    },
+    "THROW": {
+      "can_receive_team_bonus": true,
+      "clears_lure": true,
+      "levels": [
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            8,
+            10
+          ],
+          "icon": "inventory_fruit_pie_slice",
+          "movie": {},
+          "prop": "fruitpieslice",
+          "skill": 10,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            14,
+            17
+          ],
+          "icon": "inventory_cream_pie_slice",
+          "movie": {},
+          "prop": "creampieslice",
+          "skill": 50,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 225,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            24,
+            27
+          ],
+          "icon": "inventory_fruitpie",
+          "movie": {},
+          "prop": "fruitpie",
+          "skill": 400,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 1200,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            36,
+            40
+          ],
+          "icon": "inventory_creampie",
+          "movie": {},
+          "prop": "creampie",
+          "skill": 2000,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            48,
+            100
+          ],
+          "icon": "inventory_cake",
+          "movie": {},
+          "prop": "cake",
+          "skill": 6000,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            120,
+            120
+          ],
+          "icon": "inventory_wedding",
+          "movie": {},
+          "prop": "cake",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "movie_function": "doThrows",
+      "movie_module": "MovieThrow",
+      "role": "single damage",
+      "track_index": 4,
+      "uses_lure_knockback_bonus": true,
+      "velvet_rope_after_level": 3
+    },
+    "TRAP": {
+      "can_receive_team_bonus": true,
+      "clears_lure": false,
+      "levels": [
+        {
+          "accuracy": 0,
+          "damage": [
+            10,
+            12
+          ],
+          "icon": "inventory_bannana_peel",
+          "movie": {},
+          "prop": "banana",
+          "skill": 0,
+          "target": "single"
+        },
+        {
+          "accuracy": 0,
+          "damage": [
+            18,
+            20
+          ],
+          "icon": "inventory_rake",
+          "movie": {},
+          "prop": "rake",
+          "skill": 20,
+          "target": "single"
+        },
+        {
+          "accuracy": 0,
+          "damage": [
+            30,
+            35
+          ],
+          "icon": "inventory_marbles",
+          "movie": {},
+          "prop": "marbles",
+          "skill": 100,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 450,
+          "target": "single"
+        },
+        {
+          "accuracy": 0,
+          "damage": [
+            45,
+            50
+          ],
+          "icon": "inventory_quicksand_icon",
+          "movie": {},
+          "prop": "quicksand",
+          "skill": 800,
+          "target": "single"
+        },
+        {
+          "accuracy": 75,
+          "damage": [
+            4,
+            6
+          ],
+          "icon": "inventory_tart",
+          "movie": {},
+          "prop": "cupcake",
+          "skill": 1400,
+          "target": "single"
+        },
+        {
+          "accuracy": 0,
+          "damage": [
+            60,
+            70
+          ],
+          "icon": "inventory_trapdoor",
+          "movie": {},
+          "prop": "trapdoor",
+          "skill": 2000,
+          "target": "single"
+        },
+        {
+          "accuracy": 0,
+          "damage": [
+            90,
+            180
+          ],
+          "icon": "inventory_tnt",
+          "movie": {},
+          "prop": "tnt",
+          "skill": 6000,
+          "target": "single"
+        },
+        {
+          "accuracy": 0,
+          "damage": [
+            195,
+            195
+          ],
+          "icon": "inventory_traintracks",
+          "movie": {},
+          "prop": "traintrack",
+          "skill": 10000,
+          "target": "group"
+        }
+      ],
+      "movie_function": "doTraps",
+      "movie_module": "MovieTrap",
+      "role": "trap",
+      "track_index": 1,
+      "uses_lure_knockback_bonus": false,
+      "velvet_rope_after_level": 0
+    }
+  }
+}

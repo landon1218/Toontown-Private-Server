@@ -1,0 +1,98 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\hypnotize-mod.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\hypnotize-mod.bam'"
+}
+<VertexPool> hypnotize-mod.egg {
+  <Vertex> 0 {
+    -0.0245255827903748 0.579209983348846 0.174421012401581
+    <UV> { 0.992187976837158 0.765625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 1 {
+    -0.529376983642578 0.579209983348846 0.174421012401581
+    <UV> { 0.882812976837158 0.765625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 2 {
+    -0.0245255827903748 0.579209983348846 0.661715030670166
+    <UV> { 0.992187976837158 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 3 {
+    -0.529376983642578 0.579209983348846 0.661715030670166
+    <UV> { 0.882812976837158 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 4 {
+    0.510388016700745 0.579209983348846 0.176521003246307
+    <UV> { 0.882812976837158 0.765625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 5 {
+    0.00553418695926666 0.579209983348846 0.176521003246307
+    <UV> { 0.992187976837158 0.765625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 6 {
+    0.510388016700745 0.579209983348846 0.663815021514893
+    <UV> { 0.882812976837158 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 7 {
+    0.00553418695926666 0.579209983348846 0.663815021514893
+    <UV> { 0.992187976837158 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+}
+<Group> hypnotize {
+  <Dart> { structured }
+  <Group> left {
+    <DCS> { local }
+    <Transform> {
+      <Translate> { -0.284803986549377 0.579209983348846 0.422266006469727 }
+    }
+    <Polygon> {
+      <Scalar> alpha { dual }
+      <VertexRef> { 0 1 2 <Ref> { hypnotize-mod.egg } }
+    }
+    <Polygon> {
+      <Scalar> alpha { dual }
+      <VertexRef> { 2 1 3 <Ref> { hypnotize-mod.egg } }
+    }
+  }
+  <Group> right {
+    <DCS> { local }
+    <Transform> {
+      <Translate> { 0.247835993766785 0.579209983348846 0.422266006469727 }
+    }
+    <Polygon> {
+      <Scalar> alpha { dual }
+      <VertexRef> { 4 5 6 <Ref> { hypnotize-mod.egg } }
+    }
+    <Polygon> {
+      <Scalar> alpha { dual }
+      <VertexRef> { 6 5 7 <Ref> { hypnotize-mod.egg } }
+    }
+  }
+  <Joint> left {
+    <Transform> {
+      <Matrix4> {
+        1 0 0 0
+        0 1 0 0
+        0 0 1 0
+        -0.284803986549377 0.579209983348846 0.422266006469727 1
+      }
+    }
+  }
+  <Joint> right {
+    <Transform> {
+      <Matrix4> {
+        1 0 0 0
+        0 1 0 0
+        0 0 1 0
+        0.247835993766785 0.579209983348846 0.422266006469727 1
+      }
+    }
+  }
+}

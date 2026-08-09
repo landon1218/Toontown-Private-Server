@@ -1,0 +1,83 @@
+*.pyc
+*.pyo
+*.pyd
+*.log
+resources/
+news/
+sign/
+whitelist/
+*.so
+*.DS_Store
+*.jpg
+.idea
+venv/
+*.json
+!win32/.vscode/tasks.json
+!linux/.vscode/tasks.json
+!darwin/.vscode/tasks.json
+*.buildings
+*.trackRecords
+PPYTHON_PATH
+local/
+errorCode
+
+# ===== Toontown all-in-one repo exclusions =====
+
+# Large game assets/resources are intentionally NOT stored in this code repo.
+/resources/
+/screenshots/
+
+# Python bytecode / caches
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Runtime logs / diagnostics
+*.log
+*.pid
+*.tmp
+*.temp
+/tools/logs/
+
+# Local editor-generated backups
+/tools/toontask_editor_backups/
+*.bak
+*.bak_*
+*.old
+
+# Private credentials / signing material
+/tools/client_dist/access_keys.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+
+# Local archives / patch bundles
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Virtual environments / build output
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# OS / shortcut clutter
+Thumbs.db
+.DS_Store
+*.lnk
+
+# Local Blender installation - not part of Toontown source
+/blender-2.92.0-windows64/

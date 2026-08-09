@@ -1,0 +1,76 @@
+=== FishQuest Type Matching Analysis ===
+
+DEFINITIONS:
+- AnyFish = 4 (value for matching any fish type)
+- AnySpecies = -1 (special value meaning "any species")
+
+CASE 1: Clown Fish quest (family-level - should match ALL clownfish species)
+==============================================================
+Quest type: (genus=4, species=-1)  # Note: species=-1 for AnySpecies
+
+Would match:
+- Sad Clown Fish (genus=4, species=5): YES ✓ (should match!)
+- Clown Fish (genus=4, species=3): YES ✓
+- Regular Clown Fish (genus=4, species=0): YES ✓
+
+CASE 2: Sad Clown Fish quest (species-specific - should ONLY match sad clownfish)
+======================================================================
+Quest type: (genus=4, species=5)  # Specific species
+
+Would match:
+- Sad Clown Fish (genus=4, species=5): YES ✓
+- Clown Fish (genus=4, species=3): NO ✗
+- Regular Clown Fish (genus=4, species=0): NO ✗
+
+=== CURRENT QUEST.PY SETUP ===
+=========================================================
+In toontown/quest/Quests.py lines 18442-18448:
+
+TrainingFishTierSpec = {
+    TT_TIER + 2: (ToontownGlobals.ToontownCentral, 4, 3),    # Clown Fish
+    DD_TIER + 1: (ToontownGlobals.DonaldsDock, 12, 4),       # Dog Fish
+    DG_TIER: (ToontownGlobals.DaisyGardens, 2, 5),           # Cat Fish
+    MM_TIER + 1: (ToontownGlobals.MinniesMelodyland, 8, 6),  # Star Fish
+    BR_TIER + 1: (ToontownGlobals.TheBrrrgh, 0, 7),          # Balloon Fish
+    DL_TIER + 1: (ToontownGlobals.DonaldsDreamland, 20, 8),  # Moon Fish
+    DL_TIER + 3: (ToontownGlobals.DonaldsDreamland, 2, 9)}   # Cat Fish
+
+So Clown Fish is at index 3 (the third value in each tuple).
+
+=== QUOTient issue in Current Code ===
+=========================================================
+In toontown/quest/Quests.py line 18468:
+
+QuestDict[_fishQuestId] = (_fishTier, Start, (FishQuest, _fishZone, _fishCount, (_fishGenus, AnySpecies)), Any, ToonHQ, ...)
+
+The _fishGenus variable comes from TrainingFishTierSpec which is: (hood, count, genus)
+So _fishGenus = 3 (the Clown Fish genus index)
+
+But _fishGenus is being used directly, which means:
+- All these quests are created with (_fishGenus, AnySpecies) automatically!
+- Which means they ALL match ALL species in their respective genera!
+
+=== What the user needs ===
+=========================================================
+For the user's custom toontasks, they need to decide:
+
+1. If they want a FAMILY-level task (e.g., "Clown Fish"):
+   Set: (_fishGenus, AnySpecies)  # Use -1 for AnySpecies
+   Example: (_fishGenus=3, species=-1)
+
+2. If they want a SPECIES-level task (e.g., "Sad Clown Fish"):
+   Set: (_fishGenus, _specificSpecies)
+   Example: (_fishGenus=3, species=5)
+
+=== The Fix ===
+=========================================================
+In the user's custom toontask code, they need to use the correct tuple format:
+
+# For ANY clownfish (family-level - what the user wants):
+FishQuest(id, (_fishCount, (_fishGenus, AnySpecies)))
+
+# For ONLY sad clownfish (species-level):
+FishQuest(id, (_fishCount, (_fishGenus, 5)))  # specific species index
+
+The code structure is already correct! The user just needs to set up their toontasks with the right tuple values.
+

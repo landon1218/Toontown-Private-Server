@@ -1,0 +1,1365 @@
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\1dollar-bill-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\1dollar-bill-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/1dollar-bill-chan.bam :
+Bam version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/1dollar-bill-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\1dollar-bill-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\1dollar-bill-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/1dollar-bill-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/dollar.png
+:gobj(error): Unable to find texture "phase_5/maps/dollar.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/1dollar-bill-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\aoogah.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\aoogah.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/aoogah.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/aoogah.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\av_screen.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\av_screen.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/av_screen.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/square_drop_shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/square_drop_shadow.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/av_screen.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\awnings_round.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\awnings_round.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/awnings_round.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/neighborhood_common_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_4/maps/neighborhood_common_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/a_purple.png
+:gobj(error): Unable to find texture "phase_4/maps/a_purple.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/awnings_round.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\awnings_square.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\awnings_square.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/awnings_square.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/neighborhood_common_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_4/maps/neighborhood_common_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/a_blue.png
+:gobj(error): Unable to find texture "phase_4/maps/a_blue.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/keyboard_segment.png
+:gobj(error): Unable to find texture "phase_3.5/maps/keyboard_segment.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/awnings_square.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\banana-peel-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\banana-peel-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/banana-peel-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/banana-peel-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\banana-peel-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\banana-peel-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/banana-peel-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/banana-peel-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bananacreampie.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bananacreampie.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bananacreampie.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bananacreampie.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\banner.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\banner.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/banner.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/drop-shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/drop-shadow.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/phase_5_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/phase_5_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/banner.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\baseball.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\baseball.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/baseball.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/baseball.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\battle_hydrant.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\battle_hydrant.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/battle_hydrant.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/drop-shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/drop-shadow.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/battle_hydrant.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bentwand.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bentwand.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bentwand.bam : Bam version
+6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bentwand.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bikehorn.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bikehorn.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bikehorn.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bikehorn.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\billboard_ads.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\billboard_ads.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/billboard_ads.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/billboard_ads.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bird.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bird.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bird.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bird.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\birthday-cake-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\birthday-cake-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/birthday-cake-chan.bam :
+Bam version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/birthday-cake-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\birthday-cake-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\birthday-cake-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/birthday-cake-mod.bam :
+Bam version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/birthday-cake-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bottlerocket-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bottlerocket-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bottlerocket-chan.bam :
+Bam version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bottlerocket-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bottlerocket-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bottlerocket-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bottlerocket-mod.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bottlerocket-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bottlerocket.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bottlerocket.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bottlerocket.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bottlerocket.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bounced-check.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bounced-check.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bounced-check.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bounced-check.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\bugle.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\bugle.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/bugle.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/bugle.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\calculator-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\calculator-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/calculator-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/calculator-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\calculator-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\calculator-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/calculator-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/calculator-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\can.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\can.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/can.bam : Bam version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/can.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\cane.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\cane.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/cane.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/cane.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\card.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\card.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/card.bam : Bam version
+6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/card.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\chimneys.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\chimneys.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/chimneys.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/chimneys.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\cigar.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\cigar.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/cigar.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/cigar.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\crate.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\crate.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/crate.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/square_drop_shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/square_drop_shadow.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/crate.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\cream-pie-slice.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\cream-pie-slice.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/cream-pie-slice.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/cream-pie-slice.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\cubes-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\cubes-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/cubes-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/cubes-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\cubes-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\cubes-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/cubes-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/cubes-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\dagger.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\dagger.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/dagger.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/dagger.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\diner_entrance.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\diner_entrance.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/diner_entrance.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/square_drop_shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/square_drop_shadow.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/diner_entrance.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\dust-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\dust-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/dust-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/dust-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\dust-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\dust-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/dust-mod.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/tutorial_battle_props_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_3.5/maps/tutorial_battle_props_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/dust-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\elephant.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\elephant.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/elephant.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/elephant.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\evil-eye.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\evil-eye.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/evil-eye.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/evil-eye.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\feather-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\feather-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/feather-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/feather-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\feather-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\feather-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/feather-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/phase_5_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/phase_5_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/feather-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\firehose-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\firehose-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/firehose-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/firehose-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\firehose-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\firehose-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/firehose-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/firehose-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\flowerpot-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\flowerpot-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/flowerpot-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/flowerpot-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\flowerpot-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\flowerpot-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/flowerpot-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/flowerpot-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\fog_horn.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\fog_horn.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/fog_horn.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/fog_horn.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\fruit-pie-slice.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\fruit-pie-slice.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/fruit-pie-slice.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/fruit-pie-slice.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\gagshopdone.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\gagshopdone.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/gagshopdone.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/gagshopdone.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\gagshopsign.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\gagshopsign.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/gagshopsign.bam : Bam
+version 6.44
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/gagshopsign_texture.png
+:gobj(error): Unable to find texture "phase_5/maps/gagshopsign_texture.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/gagshopsign.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\gavel.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\gavel.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/gavel.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/gavel.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\geyser.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\geyser.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/geyser.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/phase_5_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/phase_5_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_2tmla_1.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_2tmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/drop-shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/drop-shadow.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/geyser.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\glass-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\glass-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/glass-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/glass-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\glass-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\glass-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/glass-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/glass-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\golf-ball.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\golf-ball.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/golf-ball.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/golf_ball.png
+:gobj(error): Unable to find texture "phase_5/maps/golf_ball.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/golf-ball.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\golf-club.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\golf-club.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/golf-club.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/golf_club.png
+:gobj(error): Unable to find texture "phase_5/maps/golf_club.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/golf-club.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\half-windsor.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\half-windsor.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/half-windsor.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/half-windsor.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\hat.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\hat.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/hat.bam : Bam version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/hat.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\hypnotize-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\hypnotize-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/hypnotize-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/hypnotize-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\hypnotize-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\hypnotize-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/hypnotize-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/hypnotize-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\kapow-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\kapow-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/kapow-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/kapow-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\kapow-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\kapow-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/kapow-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/tutorial_battle_props_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_3.5/maps/tutorial_battle_props_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/kapow-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\ladder2.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\ladder2.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/ladder2.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/square_drop_shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/square_drop_shadow.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/ladder2.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\landmark_signs.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\landmark_signs.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/landmark_signs.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/square_drop_shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/square_drop_shadow.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/landmark_signs.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\lawbook.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\lawbook.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/lawbook.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/lawbook.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\lips.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\lips.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/lips.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/lips.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\lipstick.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\lipstick.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/lipstick.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/lipstick.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\magnet.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\magnet.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/magnet.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/magnet.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\marbles-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\marbles-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/marbles-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/marbles-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\marbles-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\marbles-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/marbles-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/marbles-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\marquee.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\marquee.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/marquee.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/toontown_central_common_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_4/maps/toontown_central_common_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/new_marquee.png
+:gobj(error): Unable to find texture "phase_4/maps/new_marquee.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/square_drop_shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/square_drop_shadow.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/marquee.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\megaphone.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\megaphone.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/megaphone.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/megaphone.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\newspaper.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\newspaper.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/newspaper.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/newspaper.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\pad.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\pad.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/pad.bam : Bam version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/pad.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\partyBall.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\partyBall.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/partyBall.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/partyball1.png
+:gobj(error): Unable to find texture "phase_3.5/maps/partyball1.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/partyBall.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\pen.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\pen.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/pen.bam : Bam version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_1lmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_1lmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/pen.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\pencil.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\pencil.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/pencil.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/pencil.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\piano-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\piano-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/piano-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/piano-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\piano-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\piano-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/piano-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/keyboard_segment.png
+:gobj(error): Unable to find texture "phase_3.5/maps/keyboard_segment.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/piano-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\pink-slip.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\pink-slip.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/pink-slip.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/pink-slip.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\power-tie.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\power-tie.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/power-tie.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/power-tie.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\pufferfish.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\pufferfish.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/pufferfish.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/pufferfish.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\pumpkin_muffin.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\pumpkin_muffin.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/pumpkin_muffin.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/pumpkin_muffin.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\quicksand.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\quicksand.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/quicksand.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/quicksand.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\rake-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\rake-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/rake-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/rake-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\rake-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\rake-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/rake-mod.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/rake-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\rake-step-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\rake-step-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/rake-step-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/rake-step-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\rake-step-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\rake-step-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/rake-step-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/rake-step-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\redtape-tube.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\redtape-tube.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/redtape-tube.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/redtape-tube.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\redtape.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\redtape.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/redtape.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/redtape.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\roll-o-dex.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\roll-o-dex.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/roll-o-dex.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_1lmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_1lmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/roll-o-dex.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\roman_entrance.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\roman_entrance.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/roman_entrance.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/neighborhood_streets_common_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/neighborhood_streets_common_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/square_drop_shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/square_drop_shadow.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/roman_entrance.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\roof_access.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\roof_access.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/roof_access.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/roof_access.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\rubber-stamp-pad-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\rubber-stamp-pad-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/rubber-stamp-pad-chan.bam
+: Bam version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/rubber-stamp-pad-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\rubber-stamp-pad-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\rubber-stamp-pad-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/rubber-stamp-pad-mod.bam :
+Bam version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:linmath(warning): Tried to invert singular LMatrix4.
+:linmath(warning): Tried to invert singular LMatrix4.
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/rubber-stamp-pad-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\rubber-stamp.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\rubber-stamp.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/rubber-stamp.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/rubber-stamp.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\safe-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\safe-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/safe-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/safe-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\safe-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\safe-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/safe-mod.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_7.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_7.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/safe-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\safe.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\safe.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/safe.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_7.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_7.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/safe.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\sandbag-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\sandbag-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/sandbag-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/sandbag-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\sandbag-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\sandbag-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/sandbag-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/sandbag-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\sharpener.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\sharpener.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/sharpener.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/sharpener.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\ship.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\ship.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/ship.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/drop-shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/drop-shadow.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/ship.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\singing.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\singing.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/singing.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_1lmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_1lmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_2tmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_2tmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/pupils.png
+:gobj(error): Unable to find texture "phase_3/maps/pupils.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/singing.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\sledge_hammer.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\sledge_hammer.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/sledge_hammer.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/sledge_hammer.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\smile-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\smile-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/smile-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/smile-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\smile-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\smile-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/smile-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_2tmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_2tmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/smile-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\sodacan-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\sodacan-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/sodacan-chan.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/sodacan-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\sodacan-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\sodacan-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/sodacan-mod.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/sodacan-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\sodacan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\sodacan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/sodacan.bam : Bam version
+6.44
+:gobj(error): Texture::read() - couldn't read: ../../../resources/phase_5/maps/sodacan_texture.png
+:gobj(error): Unable to find texture "../../../resources/phase_5/maps/sodacan_texture.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/sodacan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\splash.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\splash.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/splash.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_2tmla_1.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_2tmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/splash.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\stairs.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\stairs.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/stairs.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/neighborhood_common_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_4/maps/neighborhood_common_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/stair_bannister2.png
+:gobj(error): Unable to find texture "phase_4/maps/stair_bannister2.png"
+on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/neighborhood_common_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_4/maps/neighborhood_common_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/square_drop_shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/square_drop_shadow.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/stairs.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\store_display_items.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\store_display_items.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/store_display_items.bam :
+Bam version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_1lmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_1lmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/neighborhood_common_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_4/maps/neighborhood_common_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/avatar_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_3/maps/avatar_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/avatar_palette_3cmla_11.png
+:gobj(error): Unable to find texture "phase_3/maps/avatar_palette_3cmla_11.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/cream.png
+:gobj(error): Unable to find texture "phase_3.5/maps/cream.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/neighborhood_streets_common_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/neighborhood_streets_common_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/flower_bed.png
+:gobj(error): Unable to find texture "phase_5/maps/flower_bed.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/phase_5_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/phase_5_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/flower_bed2a.png
+:gobj(error): Unable to find texture "phase_5/maps/flower_bed2a.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/phase_5_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/phase_5_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/phase_3_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_3/maps/phase_3_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/phase_5_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/phase_5_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/box_side1.png
+:gobj(error): Unable to find texture "phase_4/maps/box_side1.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/store_display_items.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\teeth-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\teeth-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/teeth-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/teeth-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\teeth-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\teeth-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/teeth-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/windup_teeth_gums.png
+:gobj(error): Unable to find texture "phase_5/maps/windup_teeth_gums.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/teeth-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\tnt-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\tnt-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/tnt-chan.bam : Bam version
+6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/tnt-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\tnt-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\tnt-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/tnt-mod.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/tnt-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\toon-prop-textures.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\toon-prop-textures.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/toon-prop-textures.bam :
+Bam version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/dollar_10.png
+:gobj(error): Unable to find texture "phase_5/maps/dollar_10.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/dollar_5.png
+:gobj(error): Unable to find texture "phase_5/maps/dollar_5.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/toon-prop-textures.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\toy_squeak_hammer.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\toy_squeak_hammer.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/toy_squeak_hammer.bam :
+Bam version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/toy_squeak_hammer.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\train.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\train.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/train.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/train_wheel.png
+:gobj(error): Unable to find texture "phase_5/maps/train_wheel.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/train.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\traintrack2.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\traintrack2.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/traintrack2.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_2tmla_1.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_2tmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/TracksA.png
+:gobj(error): Unable to find texture "phase_5/maps/TracksA.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/traintrack2.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\trapdoor.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\trapdoor.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/trapdoor.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/trapdoor.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\trashcan_TT.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\trashcan_TT.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/trashcan_TT.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/drop-shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/drop-shadow.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/trashcan_TT.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\TT_hydrant.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\TT_hydrant.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/TT_hydrant.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/neighborhood_common_palette_3cmla_3.png
+:gobj(error): Unable to find texture "phase_4/maps/neighborhood_common_palette_3cmla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/neighborhood_common_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_4/maps/neighborhood_common_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3/maps/drop-shadow.png
+:gobj(error): Unable to find texture "phase_3/maps/drop-shadow.png" on
+model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/TT_hydrant.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\uberSoundEffects.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\uberSoundEffects.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/uberSoundEffects.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_2tmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_2tmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/uberSoundEffects.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\wall_lanterns.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\wall_lanterns.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/wall_lanterns.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_4amla_3.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_4amla_3.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/toontown_central_streets_palette_3cmla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/toontown_central_streets_palette_3cmla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/wall_lanterns.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\watercooler.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\watercooler.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/watercooler.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_3.5/maps/phase_3.5_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_3.5/maps/phase_3.5_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/watercooler.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\wedding_cake.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\wedding_cake.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/wedding_cake.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_2.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_2.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_4amla_1.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_4amla_1.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/wedding_cake.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\weight-chan.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\weight-chan.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/weight-chan.bam : Bam
+version 6.24
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/weight-chan.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\weight-mod.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\weight-mod.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/weight-mod.bam : Bam
+version 6.24
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_6.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_6.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_4/maps/phase_4_palette_3cmla_7.png
+:gobj(error): Unable to find texture "phase_4/maps/phase_4_palette_3cmla_7.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/weight-mod.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\whistle.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\whistle.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/whistle.bam : Bam version
+6.24
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_5.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_5.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+:gobj(error): Texture::read() - couldn't read: phase_5/maps/battle_props_palette_3cmla_4.png
+:gobj(error): Unable to find texture "phase_5/maps/battle_props_palette_3cmla_4.png" on model-path /b/open-toontown-develop/anim_work/Phase5Bams;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d_tools;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/..;/c/Users/seagram/AppData/Local/Programs/Python/Python313/Lib/site-packages/panda3d/etc/../models
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/whistle.egg
+================================================================================
+BAM: B:\open-toontown-develop\anim_work\Phase5Bams\wooden_mallet.bam
+EGG: B:\open-toontown-develop\anim_work\Phase5Bams\wooden_mallet.egg
+OK: True
+/b/open-toontown-develop/anim_work/Phase5Bams/wooden_mallet.bam : Bam
+version 6.44
+Writing /b/open-toontown-develop/anim_work/Phase5Bams/wooden_mallet.egg

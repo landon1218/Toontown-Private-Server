@@ -1,0 +1,81 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\billboard_ads.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\billboard_ads.bam'"
+}
+<VertexPool> billboard_ads.egg {
+  <Vertex> 0 {
+    16.8460006713867 0 0
+    <UV> { 0.366216123104095 0.59272700548172 }
+    <RGBA> { 0.8037109375 0.8818359375 1 1 }
+  }
+  <Vertex> 1 {
+    16.8460006713867 0 12.7975997924805
+    <UV> { 0.366216123104095 0.959888815879822 }
+    <RGBA> { 0.8037109375 0.8818359375 1 1 }
+  }
+  <Vertex> 2 {
+    0 0 0
+    <UV> { 0.00722266873344779 0.59272700548172 }
+    <RGBA> { 0.8037109375 0.8818359375 1 1 }
+  }
+  <Vertex> 3 {
+    0 0 12.7975997924805
+    <UV> { 0.00722266128286719 0.959888815879822 }
+    <RGBA> { 0.8037109375 0.8818359375 1 1 }
+  }
+  <Vertex> 4 {
+    10 0 0
+    <UV> { 0.740228354930878 0.258168548345566 }
+    <RGBA> { 0.8037109375 0.8818359375 1 1 }
+  }
+  <Vertex> 5 {
+    10 0 10
+    <UV> { 0.738606452941895 0.616568088531494 }
+    <RGBA> { 0.8037109375 0.8818359375 1 1 }
+  }
+  <Vertex> 6 {
+    0 0 0
+    <UV> { 0.383450031280518 0.258168548345566 }
+    <RGBA> { 0.8037109375 0.8818359375 1 1 }
+  }
+  <Vertex> 7 {
+    0 0 10
+    <UV> { 0.381828308105469 0.616568088531494 }
+    <RGBA> { 0.8037109375 0.8818359375 1 1 }
+  }
+}
+<Group> props {
+  <Group> prop_signpost {
+    <Group> sign_front {
+      <Scalar> alpha { dual }
+      <Polygon> {
+        <VertexRef> { 0 1 2 <Ref> { billboard_ads.egg } }
+      }
+      <Polygon> {
+        <VertexRef> { 2 1 3 <Ref> { billboard_ads.egg } }
+      }
+    }
+    <Group> sign_origin {
+      <Transform> {
+        <Translate> { 8.5 0 8 }
+      }
+    }
+  }
+  <Group> prop_billboard {
+    <Group> billboard_front {
+      <Scalar> alpha { dual }
+      <Polygon> {
+        <VertexRef> { 4 5 6 <Ref> { billboard_ads.egg } }
+      }
+      <Polygon> {
+        <VertexRef> { 6 5 7 <Ref> { billboard_ads.egg } }
+      }
+    }
+    <Group> billboard_sign_origin {
+      <Transform> {
+        <Translate> { 5 0 7 }
+      }
+    }
+  }
+}

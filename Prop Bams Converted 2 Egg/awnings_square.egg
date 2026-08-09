@@ -1,0 +1,1061 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\awnings_square.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\awnings_square.bam'"
+}
+<VertexPool> awnings_square.egg {
+  <Vertex> 0 {
+    10 0 3.1950900554657
+    <UV> { 1 -0.739858984947205 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 1 {
+    10 -5.67011976242065 0
+    <UV> { 0 -0.176363006234169 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 2 {
+    10 0 0
+    <UV> { 1 -0.176363006234169 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 3 {
+    10 0 0
+    <UV> { 1 -0.176363006234169 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 4 {
+    10 -0.00473030982539058 -1.02191996574402
+    <UV> { 1 0 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 5 {
+    10 -5.67011976242065 0
+    <UV> { 0 -0.176363006234169 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 6 {
+    10 -5.67484998703003 -1.02191996574402
+    <UV> { 0 0 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 7 {
+    10 -5.67484998703003 -1.02191996574402
+    <UV> { 0 0 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 8 {
+    10 -0.00473030982539058 -1.02191996574402
+    <UV> { 1 0 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 9 {
+    0 0 0
+    <UV> { 1 -0.176363006234169 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 10 {
+    0 0 3.1950900554657
+    <UV> { 1 -0.739858984947205 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 11 {
+    0 -5.67011976242065 0
+    <UV> { 0 -0.176363006234169 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 12 {
+    10 -5.67011976242065 0
+    <UV> { 1.74763000011444 -0.216661006212234 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 13 {
+    10 0 3.1950900554657
+    <UV> { 1.75674998760223 -0.7743039727211 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 14 {
+    0 -5.67011976242065 0
+    <UV> { 0.00231699994765222 -0.245189994573593 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 15 {
+    0 0 3.1950900554657
+    <UV> { 0.0114323999732733 -0.80283397436142 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 16 {
+    10 -5.67011976242065 -1
+    <UV> { 1.74477994441986 -0.0421295017004013 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 17 {
+    0 -5.67011976242065 -1
+    <UV> { -0.000535952975042164 -0.0706589967012405 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 18 {
+    0 0 -1
+    <UV> { 1 0 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 19 {
+    0 -5.67011976242065 -1
+    <UV> { 0 0 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 20 {
+    10 0 0
+    <UV> { 0.344072163105011 0.919299125671387 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 21 {
+    10 0 3.1950900554657
+    <UV> { 0.344156444072723 0.832964956760406 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 22 {
+    10 -5.67011976242065 0
+    <UV> { 0.217766553163528 0.919299125671387 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 23 {
+    0 0 0
+    <UV> { 0.212519228458405 0.882933020591736 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 24 {
+    0 -5.67011976242065 0
+    <UV> { 0.342204004526138 0.882933020591736 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 25 {
+    0 0 3.1950900554657
+    <UV> { 0.212519228458405 0.747375190258026 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 26 {
+    10 -5.67011976242065 0
+    <UV> { 0.412888646125793 0.945642232894897 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 27 {
+    10 0 3.1950900554657
+    <UV> { 0.412899315357208 0.821676194667816 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 28 {
+    0 -5.67011976242065 0
+    <UV> { 0.203726008534431 0.945575952529907 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 29 {
+    0 0 3.1950900554657
+    <UV> { 0.203740954399109 0.821610152721405 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 30 {
+    10 0 -1
+    <UV> { 0.344044864177704 0.946320176124573 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 31 {
+    10 -5.67011976242065 -1
+    <UV> { 0.217740088701248 0.946320176124573 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 32 {
+    10 -5.67011976242065 -1
+    <UV> { 0.412885069847107 0.984441041946411 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 33 {
+    0 -5.67011976242065 -1
+    <UV> { 0.20372599363327 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 34 {
+    0 -5.67011976242065 -1
+    <UV> { 0.342204004526138 0.925359725952148 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 35 {
+    0 0 -1
+    <UV> { 0.212519228458405 0.925359725952148 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 36 {
+    20 0 0
+    <UV> { 1.74969005584717 0.227250993251801 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 37 {
+    20 0 3.1950900554657
+    <UV> { 1.7495299577713 0.950446009635925 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 38 {
+    20 -5.67011976242065 0
+    <UV> { 0.757954001426697 0.227648004889488 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 39 {
+    0 0 0
+    <UV> { 1.74969005584717 0.227250993251801 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 40 {
+    0 -5.67011976242065 0
+    <UV> { 0.757954001426697 0.227648004889488 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 41 {
+    0 0 3.1950900554657
+    <UV> { 1.7495299577713 0.950446009635925 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 42 {
+    20 -5.67011976242065 0
+    <UV> { 2.76187992095947 0.234532997012138 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 43 {
+    20 0 3.1950900554657
+    <UV> { 2.76223993301392 0.983884990215302 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 44 {
+    0 -5.67011976242065 0
+    <UV> { 0.00011104199802503 0.234532997012138 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 45 {
+    0 0 3.1950900554657
+    <UV> { 0.000465832999907434 0.983884990215302 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 46 {
+    20 -5.67011976242065 -1
+    <UV> { 2.76177000999451 0 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 47 {
+    0 -5.67011976242065 -1
+    <UV> { 0 0 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 48 {
+    20 0 -1
+    <UV> { 1.74974000453949 0.000904880987945944 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 49 {
+    20 -5.67011976242065 -1
+    <UV> { 0.758005023002625 0.00130153994541615 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 50 {
+    0 -5.67011976242065 -1
+    <UV> { 0.758005023002625 0.00130153994541615 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 51 {
+    0 0 -1
+    <UV> { 1.74974000453949 0.000904880987945944 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 52 {
+    20 0 0
+    <UV> { 0.322416007518768 0.945545136928558 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 53 {
+    20 0 3.1950900554657
+    <UV> { 0.322416007518768 0.821480214595795 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 54 {
+    20 -5.67011976242065 0
+    <UV> { 0.20372599363327 0.945545136928558 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 55 {
+    0 0 0
+    <UV> { 0.322416007518768 0.945545136928558 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 56 {
+    0 -5.67011976242065 0
+    <UV> { 0.20372599363327 0.945545136928558 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 57 {
+    0 0 3.1950900554657
+    <UV> { 0.322416007518768 0.821480214595795 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 58 {
+    0 0 -1
+    <UV> { 0.322416007518768 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 59 {
+    20 0 -1
+    <UV> { 0.322416007518768 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 60 {
+    20 -5.67011976242065 -1
+    <UV> { 0.20372599363327 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 61 {
+    0 -5.67011976242065 -1
+    <UV> { 0.161037117242813 0.985691606998444 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 62 {
+    0 -5.67011976242065 0
+    <UV> { 0.162302002310753 0.972298920154572 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 63 {
+    20 -5.67011976242065 -1
+    <UV> { 0.453469932079315 0.976667523384094 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 64 {
+    20 -5.67011976242065 0
+    <UV> { 0.454735159873962 0.963273882865906 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 65 {
+    0 0 3.1950900554657
+    <UV> { 0.160728052258492 0.794733345508575 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 66 {
+    20 0 3.1950900554657
+    <UV> { 0.453161329030991 0.785708367824554 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 67 {
+    20 0 0
+    <UV> { 1.9976099729538 0.756646990776062 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 68 {
+    20 0 3.1950900554657
+    <UV> { 1.9976099729538 0.975184977054596 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 69 {
+    20 -5.67011976242065 0
+    <UV> { 1.9976099729538 0.0683981031179428 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 70 {
+    0 0 0
+    <UV> { 0 0.756646990776062 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 71 {
+    0 -5.67011976242065 0
+    <UV> { 0 0.0683981031179428 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 72 {
+    0 0 3.1950900554657
+    <UV> { 0 0.975184977054596 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 73 {
+    20 -5.67011976242065 -1
+    <UV> { 1.9976099729538 0 }
+    <RGBA> { 0.894117712974548 0.894117712974548 0.894117712974548 1 }
+  }
+  <Vertex> 74 {
+    20 -5.67011976242065 0
+    <UV> { 1.9976099729538 0.0683981031179428 }
+    <RGBA> { 0.894117712974548 0.894117712974548 0.894117712974548 1 }
+  }
+  <Vertex> 75 {
+    0 -5.67011976242065 -1
+    <UV> { 0 0 }
+    <RGBA> { 0.894117712974548 0.894117712974548 0.894117712974548 1 }
+  }
+  <Vertex> 76 {
+    0 -5.67011976242065 0
+    <UV> { 0 0.0683981031179428 }
+    <RGBA> { 0.894117712974548 0.894117712974548 0.894117712974548 1 }
+  }
+  <Vertex> 77 {
+    20 0 -1
+    <UV> { 1.9976099729538 0.688248991966248 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 78 {
+    20 -5.67011976242065 -1
+    <UV> { 1.9976099729538 0 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 79 {
+    0 0 -1
+    <UV> { 0 0.688248991966248 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 80 {
+    10 0 3.1950900554657
+    <UV> { 1 1 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 81 {
+    10 -5.67011976242065 0
+    <UV> { 1 0.0843250975012779 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 82 {
+    10 0 0
+    <UV> { 1 0.730574011802673 }
+    <RGBA> { 0.9208984375 0.9208984375 0.9208984375 1 }
+  }
+  <Vertex> 83 {
+    10 0 0
+    <UV> { 1 0.730574011802673 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 84 {
+    10 -5.67011976242065 0
+    <UV> { 1 0.0843250975012779 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 85 {
+    10 0 3.1950900554657
+    <UV> { 1 1 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 86 {
+    10 -5.67484998703003 -1.02191996574402
+    <UV> { 1 -0.00238788011483848 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 87 {
+    10 -0.00473030982539058 -1.02191996574402
+    <UV> { 1 0.643860995769501 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 88 {
+    0 0 0
+    <UV> { 0 0.730574011802673 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 89 {
+    0 0 3.1950900554657
+    <UV> { 0 1 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 90 {
+    0 -5.67011976242065 0
+    <UV> { 0 0.0843250975012779 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 91 {
+    10 -5.67011976242065 -1
+    <UV> { 1 0 }
+    <RGBA> { 0.815686345100403 0.815686345100403 0.815686345100403 1 }
+  }
+  <Vertex> 92 {
+    10 -5.67011976242065 0
+    <UV> { 1 0.0843250975012779 }
+    <RGBA> { 0.815686345100403 0.815686345100403 0.815686345100403 1 }
+  }
+  <Vertex> 93 {
+    0 -5.67011976242065 -1
+    <UV> { 0 0 }
+    <RGBA> { 0.815686345100403 0.815686345100403 0.815686345100403 1 }
+  }
+  <Vertex> 94 {
+    0 -5.67011976242065 0
+    <UV> { 0 0.0843250975012779 }
+    <RGBA> { 0.815686345100403 0.815686345100403 0.815686345100403 1 }
+  }
+  <Vertex> 95 {
+    0 0 -1
+    <UV> { 0 0.646248996257782 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 96 {
+    0 -5.67011976242065 -1
+    <UV> { 0 0 }
+    <RGBA> { 0.917647123336792 0.917647123336792 0.917647123336792 1 }
+  }
+  <Vertex> 97 {
+    10 0 0
+    <UV> { 1 0.730574011802673 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 98 {
+    10 0 3.1950900554657
+    <UV> { 1 1 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 99 {
+    10 -5.67011976242065 0
+    <UV> { 1 0.0843250975012779 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 100 {
+    0 0 0
+    <UV> { 0 0.730574011802673 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 101 {
+    0 -5.67011976242065 0
+    <UV> { 0 0.0843250975012779 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 102 {
+    0 0 3.1950900554657
+    <UV> { 0 1 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 103 {
+    10 0 -1
+    <UV> { 1 0.646248996257782 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 104 {
+    10 -5.67011976242065 -1
+    <UV> { 1 0 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 105 {
+    0 0 -1
+    <UV> { 0 0.646248996257782 }
+    <RGBA> { 1 1 1 1 }
+  }
+}
+<Group> {
+  <Group> prop_awnings {
+    <Group> prop_keyboard_small {
+      <Group> S_bw {
+        <Group> decal_base {
+          <Group> {
+            <Scalar> decal { 1 }
+            <Polygon> {
+              <VertexRef> { 0 1 2 <Ref> { awnings_square.egg } }
+            }
+            <Group> decals {
+              <Scalar> decal { 1 }
+              <Polygon> {
+                <VertexRef> { 3 4 5 <Ref> { awnings_square.egg } }
+              }
+              <Polygon> {
+                <VertexRef> { 5 4 6 <Ref> { awnings_square.egg } }
+              }
+            }
+          }
+        }
+        <Polygon> {
+          <VertexRef> { 2 1 0 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 1 7 2 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 2 7 8 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 9 10 11 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 11 10 9 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 12 13 14 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 14 13 15 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 14 15 12 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 12 15 13 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 16 12 17 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 17 12 14 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 17 14 16 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 16 14 12 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 18 9 19 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 19 9 11 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 19 11 18 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 18 11 9 <Ref> { awnings_square.egg } }
+        }
+      }
+      <Group> S_yp {
+        <Polygon> {
+          <VertexRef> { 20 21 22 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 22 21 20 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 23 24 25 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 25 24 23 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 26 27 28 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 28 27 29 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 28 29 26 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 26 29 27 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 30 20 31 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 31 20 22 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 31 22 30 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 30 22 20 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 32 26 33 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 33 26 28 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 33 28 32 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 32 28 26 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 34 24 35 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 35 24 23 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 35 23 34 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 34 23 24 <Ref> { awnings_square.egg } }
+        }
+      }
+    }
+    <Group> prop_keyboard_large {
+      <Group> L_bw {
+        <Polygon> {
+          <VertexRef> { 36 37 38 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 38 37 36 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 39 40 41 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 41 40 39 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 42 43 44 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 44 43 45 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 44 45 42 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 42 45 43 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 46 42 47 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 47 42 44 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 47 44 46 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 46 44 42 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 48 36 49 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 49 36 38 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 49 38 48 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 48 38 36 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 50 40 51 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 51 40 39 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 51 39 50 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 50 39 40 <Ref> { awnings_square.egg } }
+        }
+      }
+      <Group> L_yp {
+        <Polygon> {
+          <VertexRef> { 52 53 54 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 54 53 52 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 55 56 57 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 57 56 55 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 33 56 58 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 58 56 55 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 58 55 33 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 33 55 56 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 59 52 60 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 60 52 54 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 60 54 59 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 59 54 52 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 61 62 63 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 63 62 64 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 63 64 61 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 61 64 62 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 62 65 64 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 64 65 66 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 64 66 62 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 62 66 65 <Ref> { awnings_square.egg } }
+        }
+      }
+    }
+    <Group> propr_keyboard_large2 {
+      <Group> o14 {
+        <Polygon> {
+          <VertexRef> { 67 68 69 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 69 68 67 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 70 71 72 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 72 71 70 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 69 68 71 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 71 68 72 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 71 72 69 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 69 72 68 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 73 74 75 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 75 74 76 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 75 76 73 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 73 76 74 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 77 67 78 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 78 67 69 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 78 69 77 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 77 69 67 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 47 71 79 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 79 71 70 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 79 70 47 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 47 70 71 <Ref> { awnings_square.egg } }
+        }
+      }
+      <Group> o15 {
+        <Polygon> {
+          <VertexRef> { 67 68 69 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 69 68 67 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 70 71 72 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 72 71 70 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 47 71 79 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 79 71 70 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 79 70 47 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 47 70 71 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 77 67 78 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 78 67 69 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 78 69 77 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 77 69 67 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 75 76 73 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 73 76 74 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 73 74 75 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 75 74 76 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 71 72 69 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 69 72 68 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 69 68 71 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 71 68 72 <Ref> { awnings_square.egg } }
+        }
+      }
+    }
+    <Group> prop_keyboard_small2 {
+      <Group> o16 {
+        <Group> decal_base {
+          <Group> {
+            <Scalar> decal { 1 }
+            <Polygon> {
+              <VertexRef> { 80 81 82 <Ref> { awnings_square.egg } }
+            }
+            <Group> decals {
+              <Scalar> decal { 1 }
+              <Polygon> {
+                <VertexRef> { 3 4 5 <Ref> { awnings_square.egg } }
+              }
+              <Polygon> {
+                <VertexRef> { 5 4 6 <Ref> { awnings_square.egg } }
+              }
+            }
+          }
+        }
+        <Polygon> {
+          <VertexRef> { 83 84 85 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 84 86 83 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 83 86 87 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 88 89 90 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 90 89 88 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 84 85 90 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 90 85 89 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 90 89 84 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 84 89 85 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 91 92 93 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 93 92 94 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 93 94 91 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 91 94 92 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 95 88 96 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 96 88 90 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 96 90 95 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 95 90 88 <Ref> { awnings_square.egg } }
+        }
+      }
+      <Group> o17 {
+        <Polygon> {
+          <VertexRef> { 97 98 99 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 99 98 97 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 100 101 102 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 102 101 100 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 99 98 101 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 101 98 102 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 101 102 99 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 99 102 98 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 103 97 104 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 104 97 99 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 104 99 103 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 103 99 97 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 91 92 93 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 93 92 94 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 93 94 91 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 91 94 92 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 47 101 105 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 105 101 100 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 105 100 47 <Ref> { awnings_square.egg } }
+        }
+        <Polygon> {
+          <VertexRef> { 47 100 101 <Ref> { awnings_square.egg } }
+        }
+      }
+    }
+  }
+}

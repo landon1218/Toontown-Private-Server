@@ -1,0 +1,5 @@
+================================================================================
+EGG: B:\open-toontown-develop\anim_work\battle_gui.egg
+BAM: B:\open-toontown-develop\anim_work\battle_gui.bam
+OK: True
+Writing /b/open-toontown-develop/anim_work/battle_gui.bam

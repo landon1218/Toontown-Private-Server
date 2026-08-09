@@ -1,0 +1,74 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\fruit-pie-slice.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\fruit-pie-slice.bam'"
+}
+<VertexPool> fruit-pie-slice.egg {
+  <Vertex> 0 {
+    -0.230491995811462 -0.495902001857758 0.00252599990926683
+    <UV> { 0.106011874973774 0.742034494876862 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 1 {
+    -0.482564985752106 0.139751002192497 0.00252599990926683
+    <UV> { 0.152924373745918 0.72349750995636 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 2 {
+    0.663532972335815 0.295940011739731 0.00252599990926683
+    <UV> { 0.2421875 0.742187976837158 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 3 {
+    0.663532972335815 0.295940011739731 0.419602990150452
+    <UV> { 0.2421875 0.507812976837158 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 4 {
+    -0.230491995811462 -0.495902001857758 0.419602990150452
+    <UV> { 0.106011874973774 0.507966578006744 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 5 {
+    -0.482564985752106 0.139751002192497 0.419602990150452
+    <UV> { 0.152924373745918 0.526503503322601 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 6 {
+    0.663532972335815 0.295940011739731 0.419602990150452
+    <UV> { 0.0078125 0.507812976837158 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 7 {
+    0.663532972335815 0.295940011739731 0.00252599990926683
+    <UV> { 0.0078125 0.742187976837158 }
+    <RGBA> { 1 1 1 1 }
+  }
+}
+<Group> fruit-pie-slice {
+  <Dart> { structured }
+  <Polygon> {
+    <VertexRef> { 0 1 2 <Ref> { fruit-pie-slice.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 2 1 3 <Ref> { fruit-pie-slice.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 4 3 5 <Ref> { fruit-pie-slice.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 5 3 1 <Ref> { fruit-pie-slice.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 5 1 4 <Ref> { fruit-pie-slice.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 4 1 0 <Ref> { fruit-pie-slice.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 4 0 6 <Ref> { fruit-pie-slice.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 6 0 7 <Ref> { fruit-pie-slice.egg } }
+  }
+}

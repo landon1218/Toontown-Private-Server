@@ -1,0 +1,1336 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\banana-peel-mod.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\banana-peel-mod.bam'"
+}
+<VertexPool> banana-peel-mod.egg {
+  <Vertex> 0 {
+    -0.246480002999306 -0.0921384990215302 0.109828002750874
+    <UV> { 0.175691977143288 0.726061999797821 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.32 joint_innerD:0.68
+  }
+  <Vertex> 1 {
+    -0.235982999205589 -0.100226998329163 0.0370608009397984
+    <UV> { 0.174682483077049 0.725328624248505 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.69 joint_innerD:0.31
+  }
+  <Vertex> 2 {
+    -0.484807997941971 -0.415495008230209 0.015030300244689
+    <UV> { 0.195845559239388 0.695368468761444 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.46 joint_outerC:0.54
+  }
+  <Vertex> 3 {
+    0.0675617977976799 0.147863999009132 0.158765003085136
+    <UV> { 0.182485342025757 0.629750072956085 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.65 joint_innerE:0.35
+  }
+  <Vertex> 4 {
+    0.0707022994756699 0.14138899743557 0.109828002750874
+    <UV> { 0.183318942785263 0.629175543785095 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.64 joint_innerE:0.36
+  }
+  <Vertex> 5 {
+    0.0737039968371391 0.52139800786972 0.0537053011357784
+    <UV> { 0.18025615811348 0.664340913295746 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.46 joint_outerA:0.54
+  }
+  <Vertex> 6 {
+    -0.00323521997779608 0.89682000875473 0.115394003689289
+    <UV> { 0.157664880156517 0.69846385717392 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerA:1
+  }
+  <Vertex> 7 {
+    -0.0730969980359077 0.880119979381561 0.13417099416256
+    <UV> { 0.140725255012512 0.696379482746124 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerA:1
+  }
+  <Vertex> 8 {
+    -0.174097001552582 0.14411099255085 0.117747999727726
+    <UV> { 0.187319710850716 0.628322422504425 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.61 joint_innerD:0.39
+  }
+  <Vertex> 9 {
+    -0.163112998008728 0.137610003352165 0.0450345017015934
+    <UV> { 0.186794936656952 0.627117097377777 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.61 joint_innerD:0.39
+  }
+  <Vertex> 10 {
+    -0.506847977638245 0.278329998254776 -0.00472680013626814
+    <UV> { 0.189881235361099 0.662692368030548 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerD:0.49 joint_outerD:0.51
+  }
+  <Vertex> 11 {
+    -0.885635018348694 0.328799992799759 0.067673496901989
+    <UV> { 0.171026051044464 0.698318421840668 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerD:1
+  }
+  <Vertex> 12 {
+    -0.900117993354797 0.232223004102707 0.119745001196861
+    <UV> { 0.149345636367798 0.696311771869659 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerD:1
+  }
+  <Vertex> 13 {
+    0.151104003190994 -0.0860655009746552 0.153334006667137
+    <UV> { 0.15652796626091 0.627510905265808 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.57 joint_innerE:0.43
+  }
+  <Vertex> 14 {
+    0.164274007081985 -0.0941132977604866 0.0808593034744263
+    <UV> { 0.154592499136925 0.628172695636749 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.68 joint_innerE:0.32
+  }
+  <Vertex> 15 {
+    0.553524971008301 0.0161566995084286 0.0292888004332781
+    <UV> { 0.157908916473389 0.662533640861511 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerE:0.45 joint_outerE:0.55
+  }
+  <Vertex> 16 {
+    -0.0454954989254475 -0.234394997358322 0.131819993257523
+    <UV> { 0.186576575040817 0.625464260578156 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.37 joint_innerC:0.63
+  }
+  <Vertex> 17 {
+    -0.0336467996239662 -0.243440002202988 0.0592015013098717
+    <UV> { 0.185679137706757 0.626699328422546 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.31 joint_innerC:0.69
+  }
+  <Vertex> 18 {
+    0.187909007072449 -0.579784989356995 0.000657110009342432
+    <UV> { 0.18746392428875 0.662022173404694 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.37 joint_outerB:0.63
+  }
+  <Vertex> 19 {
+    0.452075004577637 -0.869126975536346 0.0985575020313263
+    <UV> { 0.177191451191902 0.695970833301544 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerB:1
+  }
+  <Vertex> 20 {
+    0.505037009716034 -0.781463027000427 0.150441005825996
+    <UV> { 0.158957749605179 0.692124128341675 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerB:1
+  }
+  <Vertex> 21 {
+    -0.484807997941971 -0.415495008230209 0.015030300244689
+    <UV> { 0.192493632435799 0.659535467624664 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.46 joint_outerC:0.54
+  }
+  <Vertex> 22 {
+    -0.695670008659363 -0.754504978656769 0.0257002990692854
+    <UV> { 0.190904408693314 0.692269802093506 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerC:1
+  }
+  <Vertex> 23 {
+    -0.589919984340668 -0.794966995716095 0.0813988000154495
+    <UV> { 0.158165901899338 0.690392971038818 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerC:1
+  }
+  <Vertex> 24 {
+    -0.239527001976967 0.0167772006243467 0.903259992599487
+    <UV> { 0.238276079297066 0.720055997371674 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 25 {
+    -0.341293007135391 -0.0161668993532658 0.961364984512329
+    <UV> { 0.271762996912003 0.731178998947144 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 26 {
+    -0.223342001438141 -0.0308586992323399 0.905030012130737
+    <UV> { 0.217134371399879 0.719514846801758 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 27 {
+    0.909871995449066 0.181047007441521 0.133131995797157
+    <UV> { 0.166473150253296 0.696547150611877 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerE:1
+  }
+  <Vertex> 28 {
+    1.22353994846344 0.412099987268448 0.347130000591278
+    <UV> { 0.183428362011909 0.729979932308197 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerE:0.02 joint_outerE:0.98
+  }
+  <Vertex> 29 {
+    0.833582997322083 0.27708500623703 0.186993002891541
+    <UV> { 0.180873811244965 0.695227324962616 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerE:1
+  }
+  <Vertex> 30 {
+    -0.243270993232727 -0.58645498752594 0.0414604991674423
+    <UV> { 0.105203278362751 0.660674393177032 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.46 joint_outerC:0.54
+  }
+  <Vertex> 31 {
+    -0.235982999205589 -0.100226998329163 0.0370608009397984
+    <UV> { 0.180861324071884 0.626764059066772 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.69 joint_innerD:0.31
+  }
+  <Vertex> 32 {
+    0.42417499423027 -0.401528000831604 0.0265107993036509
+    <UV> { 0.129752352833748 0.66042560338974 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.44 joint_outerB:0.56
+  }
+  <Vertex> 33 {
+    -0.598354995250702 -0.0203373990952969 -0.0147401001304388
+    <UV> { 0.119183294475079 0.66066837310791 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerD:0.49 joint_outerD:0.51
+  }
+  <Vertex> 34 {
+    -0.160319998860359 0.51782500743866 0.0280968006700277
+    <UV> { 0.122988983988762 0.662201166152954 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.48 joint_outerA:0.52
+  }
+  <Vertex> 35 {
+    0.0707022994756699 0.14138899743557 0.109828002750874
+    <UV> { 0.196865126490593 0.63098132610321 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.64 joint_innerE:0.36
+  }
+  <Vertex> 36 {
+    0.459535002708435 0.292789995670319 0.0190037004649639
+    <UV> { 0.197269216179848 0.666165232658386 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerE:0.41 joint_outerE:0.59
+  }
+  <Vertex> 37 {
+    -0.0569941997528076 0.490157008171082 0.113889001309872
+    <UV> { 0.148565545678139 0.66044145822525 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.63 joint_outerA:0.37
+  }
+  <Vertex> 38 {
+    -0.530555009841919 0.12024199962616 0.0529695004224777
+    <UV> { 0.154392138123512 0.659407734870911 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerD:0.62 joint_outerD:0.38
+  }
+  <Vertex> 39 {
+    0.263765007257462 -0.45422300696373 0.0873704999685287
+    <UV> { 0.161348193883896 0.65651261806488 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.64 joint_outerB:0.36
+  }
+  <Vertex> 40 {
+    -0.246480002999306 -0.0921384990215302 0.109828002750874
+    <UV> { 0.184759870171547 0.626669049263 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.32 joint_innerD:0.68
+  }
+  <Vertex> 41 {
+    -0.35853499174118 -0.463809996843338 0.0895212963223457
+    <UV> { 0.153401598334312 0.657294452190399 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.62 joint_outerC:0.38
+  }
+  <Vertex> 42 {
+    0.164274007081985 -0.0941132977604866 0.0808593034744263
+    <UV> { 0.137333735823631 0.625361859798431 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.68 joint_innerE:0.32
+  }
+  <Vertex> 43 {
+    0.151104003190994 -0.0860655009746552 0.153334006667137
+    <UV> { 0.138554140925407 0.624135732650757 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.57 joint_innerE:0.43
+  }
+  <Vertex> 44 {
+    -0.0336467996239662 -0.243440002202988 0.0592015013098717
+    <UV> { 0.107737921178341 0.627718150615692 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.31 joint_innerC:0.69
+  }
+  <Vertex> 45 {
+    -0.0454954989254475 -0.234394997358322 0.131819993257523
+    <UV> { 0.112124778330326 0.627616822719574 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.37 joint_innerC:0.63
+  }
+  <Vertex> 46 {
+    -0.235982999205589 -0.100226998329163 0.0370608009397984
+    <UV> { 0.130496218800545 0.625505328178406 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.69 joint_innerD:0.31
+  }
+  <Vertex> 47 {
+    -0.246480002999306 -0.0921384990215302 0.109828002750874
+    <UV> { 0.131397008895874 0.626721382141113 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.32 joint_innerD:0.68
+  }
+  <Vertex> 48 {
+    -0.163112998008728 0.137610003352165 0.0450345017015934
+    <UV> { 0.126104801893234 0.627018511295319 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.61 joint_innerD:0.39
+  }
+  <Vertex> 49 {
+    -0.174097001552582 0.14411099255085 0.117747999727726
+    <UV> { 0.123350352048874 0.627534687519073 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.61 joint_innerD:0.39
+  }
+  <Vertex> 50 {
+    0.839879989624023 0.387050002813339 0.125474005937576
+    <UV> { 0.193890646100044 0.699076771736145 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerE:1
+  }
+  <Vertex> 51 {
+    -0.298272997140884 -0.0320952013134956 0.85718297958374
+    <UV> { 0.0306257419288158 0.71759957075119 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 52 {
+    -0.283533006906509 0.0160128995776176 0.858792006969452
+    <UV> { 0.0225867684930563 0.717106699943542 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 53 {
+    -0.247136995196342 -0.0480237007141113 0.654057025909424
+    <UV> { 0.0979491993784904 0.692618846893311 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 54 {
+    -0.217656999826431 0.0481925010681152 0.657280027866364
+    <UV> { 0.0321312621235847 0.69163316488266 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 55 {
+    -0.224572002887726 -0.072954498231411 0.467202991247177
+    <UV> { 0.105496741831303 0.670756220817566 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 56 {
+    -0.172984004020691 0.0954208001494408 0.472847014665604
+    <UV> { 0.0397589094936848 0.669031262397766 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 57 {
+    -0.246480002999306 -0.0921384990215302 0.109828002750874
+    <UV> { 0.10049320012331 0.638955593109131 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.32 joint_innerD:0.68
+  }
+  <Vertex> 58 {
+    -0.174097001552582 0.14411099255085 0.117747999727726
+    <UV> { 0.0564329028129578 0.636535406112671 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.61 joint_innerD:0.39
+  }
+  <Vertex> 59 {
+    -0.0454954989254475 -0.234394997358322 0.131819993257523
+    <UV> { 0.148483961820602 0.63223534822464 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.37 joint_innerC:0.63
+  }
+  <Vertex> 60 {
+    -0.0813290029764175 -0.17434099316597 0.482876986265182
+    <UV> { 0.168016776442528 0.665966629981995 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 61 {
+    -0.183920994400978 -0.105959996581078 0.763447999954224
+    <UV> { 0.18405969440937 0.701930165290833 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 62 {
+    -0.247136995196342 -0.0480237007141113 0.654057025909424
+    <UV> { 0.337904185056686 0.692618846893311 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 63 {
+    -0.298272997140884 -0.0320952013134956 0.85718297958374
+    <UV> { 0.270580738782883 0.71759957075119 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 64 {
+    -0.263377010822296 -0.0610634982585907 0.900650024414062
+    <UV> { 0.198495373129845 0.720853447914124 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 65 {
+    -0.10385300219059 -0.045550499111414 0.772204995155334
+    <UV> { 0.211185157299042 0.699252903461456 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 66 {
+    0.0587876997888088 -0.0686265006661415 0.49821001291275
+    <UV> { 0.206830218434334 0.661281526088715 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 67 {
+    0.151104003190994 -0.0860655009746552 0.153334006667137
+    <UV> { 0.202539339661598 0.625661671161652 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.57 joint_innerE:0.43
+  }
+  <Vertex> 68 {
+    -0.136222004890442 0.0497213006019592 0.768665015697479
+    <UV> { 0.237454473972321 0.700335264205933 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 69 {
+    0.00214184005744755 0.0980957970023155 0.492009997367859
+    <UV> { 0.241948589682579 0.663175642490387 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 70 {
+    0.0675617977976799 0.147863999009132 0.158765003085136
+    <UV> { 0.252275049686432 0.632643043994904 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.65 joint_innerE:0.35
+  }
+  <Vertex> 71 {
+    -0.128326997160912 0.894906997680664 0.101704999804497
+    <UV> { 0.127053812146187 0.69732004404068 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerA:1
+  }
+  <Vertex> 72 {
+    -0.0786489993333817 1.27113997936249 0.258522003889084
+    <UV> { 0.135458007454872 0.732496738433838 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.02 joint_outerA:0.98
+  }
+  <Vertex> 73 {
+    -0.941537976264954 0.146342992782593 0.0615562982857227
+    <UV> { 0.127836793661118 0.697081923484802 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerD:1
+  }
+  <Vertex> 74 {
+    -1.27190005779266 0.345499992370605 0.278328001499176
+    <UV> { 0.144401118159294 0.733458876609802 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerD:0.02 joint_outerD:0.98
+  }
+  <Vertex> 75 {
+    0.0675617977976799 0.147863999009132 0.158765003085136
+    <UV> { 0.198055297136307 0.631015419960022 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.65 joint_innerE:0.35
+  }
+  <Vertex> 76 {
+    0.497694998979568 0.145120993256569 0.0895214974880219
+    <UV> { 0.178582236170769 0.660638928413391 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerE:0.47 joint_outerE:0.53
+  }
+  <Vertex> 77 {
+    0.617031991481781 -0.744673013687134 0.116608001291752
+    <UV> { 0.136898204684258 0.694856107234955 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerB:1
+  }
+  <Vertex> 78 {
+    0.739431977272034 -1.11833000183105 0.377216994762421
+    <UV> { 0.158739879727364 0.72810697555542 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerB:0.02 joint_outerB:0.98
+  }
+  <Vertex> 79 {
+    -0.493389993906021 -0.897677004337311 0.0478347986936569
+    <UV> { 0.117801390588284 0.693223536014557 }
+    <RGBA> { 1 1 1 1 }
+    // joint_outerC:1
+  }
+  <Vertex> 80 {
+    -0.834122002124786 -1.14285004138947 0.147202998399734
+    <UV> { 0.163452595472336 0.725212931632996 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerC:0.01 joint_outerC:0.99
+  }
+  <Vertex> 81 {
+    -0.283533006906509 0.0160128995776176 0.858792006969452
+    <UV> { 0.262541770935059 0.717106699943542 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 82 {
+    -0.217656999826431 0.0481925010681152 0.657280027866364
+    <UV> { 0.272086948156357 0.69163316488266 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 83 {
+    -0.172984004020691 0.0954208001494408 0.472847014665604
+    <UV> { 0.279712706804276 0.669031262397766 }
+    <RGBA> { 1 1 1 1 }
+    // all_peels:1
+  }
+  <Vertex> 84 {
+    -0.174097001552582 0.14411099255085 0.117747999727726
+    <UV> { 0.296387195587158 0.636535406112671 }
+    <RGBA> { 1 1 1 1 }
+    // joint_innerA:0.61 joint_innerD:0.39
+  }
+}
+<Group> banana-peel {
+  <Dart> { structured }
+  <Polygon> {
+    <VertexRef> { 0 1 2 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 3 4 5 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 5 6 7 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 8 9 10 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 10 11 12 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 13 14 15 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 16 17 18 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 18 19 20 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 21 22 23 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 24 25 26 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 27 28 29 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 22 21 30 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 30 21 31 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 19 18 32 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 32 18 17 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 11 10 33 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 33 10 9 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 6 5 34 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 34 5 4 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 35 36 14 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 14 36 15 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 3 5 37 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 37 5 7 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 8 10 38 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 38 10 12 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 16 18 39 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 39 18 20 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 40 21 41 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 41 21 23 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 17 42 32 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 32 42 43 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 32 43 39 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 39 43 16 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 31 44 30 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 30 44 45 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 30 45 41 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 41 45 40 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 9 46 33 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 33 46 47 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 33 47 38 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 38 47 8 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 4 48 34 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 34 48 49 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 34 49 37 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 37 49 3 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 15 36 27 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 27 36 50 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 27 50 28 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 28 50 29 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 51 52 53 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 53 52 54 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 53 54 55 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 55 54 56 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 55 56 57 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 57 56 58 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 57 59 55 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 55 59 60 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 55 60 53 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 53 60 61 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 62 61 63 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 63 61 64 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 63 64 25 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 25 64 26 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 26 64 65 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 65 64 61 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 65 61 66 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 66 61 60 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 66 60 67 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 67 60 59 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 24 26 68 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 68 26 65 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 68 65 69 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 69 65 66 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 69 66 70 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 70 66 67 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 34 37 71 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 71 37 7 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 71 7 72 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 72 7 6 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 72 6 71 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 71 6 34 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 33 38 73 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 73 38 12 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 73 12 74 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 74 12 11 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 74 11 73 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 73 11 33 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 35 75 36 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 36 75 76 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 36 76 50 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 50 76 29 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 75 13 76 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 76 13 15 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 76 15 29 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 29 15 27 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 32 39 77 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 77 39 20 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 77 20 78 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 78 20 19 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 78 19 77 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 77 19 32 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 30 41 79 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 79 41 23 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 79 23 80 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 80 23 22 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 80 22 79 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 79 22 30 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 63 25 81 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 81 25 24 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 81 24 82 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 82 24 68 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 82 68 83 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 83 68 69 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 83 69 84 <Ref> { banana-peel-mod.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 84 69 70 <Ref> { banana-peel-mod.egg } }
+  }
+  <Joint> all_peels {
+    <Joint> joint_innerA {
+      <Transform> {
+        <Matrix4> {
+          0.990215054438912 0 0.13955300113637 0
+          0 1.00000005960465 0 0
+          -0.13955300113637 0 0.990215054438912 0
+          -0.0497796966032401 0.146038987996518 0.142318987838918 1
+        }
+      }
+      <DefaultPose> {
+        <Matrix4> {
+          0.990215003490448 0 0.139552995562553 0
+          0 1 0 0
+          -0.139552995562553 0 0.990215003490448 0
+          -0.0497796982526779 0.146038994193077 0.142318993806839 1
+        }
+      }
+      <Joint> joint_outerA {
+        <Transform> {
+          <Matrix4> {
+            0.999999938899085 8.87821586502197e-10 4.2454590398755e-09 0
+            -1.89647634402101e-10 0.982001956756735 0.188872997154667 0
+            -6.51885995184287e-09 -0.188872983108643 0.982002017550856 0
+            -0.00147324049069844 0.736818017247966 -0.0104535870249362 1
+          }
+        }
+        <DefaultPose> {
+          <Matrix4> {
+            1 0 0 0
+            0 0.982002019882202 0.188872992992401 0
+            0 -0.188872992992401 0.982002019882202 0
+            -0.00147323997225612 0.736818015575409 -0.0104536004364491 1
+          }
+        }
+        <VertexRef> {
+          37
+          <Scalar> membership { 0.370000004768372 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          34
+          <Scalar> membership { 0.519999980926514 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          5
+          <Scalar> membership { 0.540000021457672 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          72
+          <Scalar> membership { 0.980000019073486 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          6 7 71
+          <Scalar> membership { 1 }
+          <Ref> { banana-peel-mod.egg }
+        }
+      }
+      <VertexRef> {
+        72
+        <Scalar> membership { 0.0199999995529652 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        5
+        <Scalar> membership { 0.46000000834465 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        34
+        <Scalar> membership { 0.479999989271164 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        8 9 48 49 58 84
+        <Scalar> membership { 0.610000014305115 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        37
+        <Scalar> membership { 0.629999995231628 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        4 35
+        <Scalar> membership { 0.639999985694885 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        3 70 75
+        <Scalar> membership { 0.649999976158142 }
+        <Ref> { banana-peel-mod.egg }
+      }
+    }
+    <Joint> joint_innerB {
+      <Transform> {
+        <Matrix4> {
+          -0.800886947305884 -0.588080961143036 -0.112870995602132 0
+          0.582326999932858 -0.808801992115028 0.082068503728443 0
+          -0.139552986822015 1.55412284636291e-09 0.990214952750473 0
+          0.0742252037749611 -0.158371002916069 0.142318995767609 1
+        }
+      }
+      <DefaultPose> {
+        <Matrix4> {
+          -0.800886988639832 -0.588081002235413 -0.112870998680592 0
+          0.582327008247375 -0.808802008628845 0.0820685029029846 0
+          -0.139552995562553 -6.77088052292163e-10 0.990215003490448 0
+          0.0742252022027969 -0.15837100148201 0.142318993806839 1
+        }
+      }
+      <Joint> joint_outerB {
+        <Transform> {
+          <Matrix4> {
+            0.999999999159046 1.66831777091009e-08 5.62013321991905e-09 0
+            1.99389673868899e-09 0.982001952129934 0.188872991658046 0
+            7.12940546876428e-09 -0.188872995000078 0.982002066026662 0
+            0.0349775042557164 0.75610499741818 -0.0485862997174738 1
+          }
+        }
+        <DefaultPose> {
+          <Matrix4> {
+            1 0 0 0
+            0 0.982002019882202 0.188872992992401 0
+            0 -0.188872992992401 0.982002019882202 0
+            0.0349774993956089 0.756105005741119 -0.0485863015055656 1
+          }
+        }
+        <VertexRef> {
+          39
+          <Scalar> membership { 0.360000014305115 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          32
+          <Scalar> membership { 0.560000002384186 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          18
+          <Scalar> membership { 0.629999995231628 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          78
+          <Scalar> membership { 0.980000019073486 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          19 20 77
+          <Scalar> membership { 1 }
+          <Ref> { banana-peel-mod.egg }
+        }
+      }
+      <VertexRef> {
+        78
+        <Scalar> membership { 0.0199999995529652 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        17 44
+        <Scalar> membership { 0.310000002384186 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        16 18 45 59
+        <Scalar> membership { 0.370000004768372 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        32
+        <Scalar> membership { 0.439999997615814 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        13 43 67
+        <Scalar> membership { 0.569999992847443 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        39
+        <Scalar> membership { 0.639999985694885 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        14 42
+        <Scalar> membership { 0.680000007152557 }
+        <Ref> { banana-peel-mod.egg }
+      }
+    }
+    <Joint> joint_innerC {
+      <Transform> {
+        <Matrix4> {
+          -0.818472972168566 0.574020010729006 -0.024563399305076 0
+          -0.570930020089333 -0.817367019228755 -0.0771297022515422 0
+          -0.0643513014524717 -0.0491046037535162 0.996717990595763 0
+          -0.138639001370722 -0.168518004640852 0.0818687978442182 1
+        }
+      }
+      <DefaultPose> {
+        <Matrix4> {
+          -0.818472981452942 0.574020028114319 -0.0245634000748396 0
+          -0.570930004119873 -0.817367017269135 -0.0771296992897987 0
+          -0.0643512979149818 -0.0491046011447906 0.996717989444733 0
+          -0.138639003038406 -0.168518006801605 0.0818687975406647 1
+        }
+      }
+      <Joint> joint_outerC {
+        <Transform> {
+          <Matrix4> {
+            0.999999951169459 -5.50075648464259e-09 -2.75540201766233e-10 0
+            -3.422259310853e-08 0.996800973498313 0.0799205950383273 0
+            7.58412811718845e-10 -0.0799205930021518 0.996800921198088 0
+            0.0062693358119484 0.784247004486039 0.0541888081632403 1
+          }
+        }
+        <DefaultPose> {
+          <Matrix4> {
+            1 0 0 0
+            0 0.996801018714905 0.0799205973744392 0
+            0 -0.0799205973744392 0.996801018714905 0
+            0.00626933015882969 0.784246981143951 0.0541887991130352 1
+          }
+        }
+        <VertexRef> {
+          41
+          <Scalar> membership { 0.379999995231628 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          2 21 30
+          <Scalar> membership { 0.540000021457672 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          80
+          <Scalar> membership { 0.990000009536743 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          22 23 79
+          <Scalar> membership { 1 }
+          <Ref> { banana-peel-mod.egg }
+        }
+      }
+      <VertexRef> {
+        80
+        <Scalar> membership { 0.00999999977648258 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        0 40 47 57
+        <Scalar> membership { 0.319999992847443 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        2 21 30
+        <Scalar> membership { 0.46000000834465 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        41
+        <Scalar> membership { 0.620000004768372 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        16 45 59
+        <Scalar> membership { 0.629999995231628 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        1 17 31 44 46
+        <Scalar> membership { 0.689999997615814 }
+        <Ref> { banana-peel-mod.egg }
+      }
+    }
+    <Joint> joint_innerD {
+      <Transform> {
+        <Matrix4> {
+          0.302736983016648 0.952118974829187 0.0426653978129875 0
+          -0.942802013337545 0.305728992894494 -0.13287100295512 0
+          -0.139552993557516 -2.71356259381591e-09 0.990214989602163 0
+          -0.213851010172464 0.0105018999895673 0.142318994167991 1
+        }
+      }
+      <DefaultPose> {
+        <Matrix4> {
+          0.30273699760437 0.952118992805481 0.0426653996109962 0
+          -0.942802011966705 0.305729001760483 -0.132871001958847 0
+          -0.139552995562553 -4.66360949857858e-10 0.990215003490448 0
+          -0.213851004838943 0.0105018997564912 0.142318993806839 1
+        }
+      }
+      <Joint> joint_outerD {
+        <Transform> {
+          <Matrix4> {
+            0.999999990977735 -7.09148271962196e-09 -1.92886391581215e-09 0
+            2.83775108984169e-08 0.982002015125902 0.188872994592617 0
+            -1.2227449400215e-09 -0.188872980346931 0.982001963912335 0
+            -0.00934976253857413 0.717737041363879 0.0739347074904952 1
+          }
+        }
+        <DefaultPose> {
+          <Matrix4> {
+            1 0 0 0
+            0 0.982002019882202 0.188872992992401 0
+            0 -0.188872992992401 0.982002019882202 0
+            -0.00934976991266012 0.717737019062042 0.0739346966147423 1
+          }
+        }
+        <VertexRef> {
+          38
+          <Scalar> membership { 0.379999995231628 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          10 33
+          <Scalar> membership { 0.509999990463257 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          74
+          <Scalar> membership { 0.980000019073486 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          11 12 73
+          <Scalar> membership { 1 }
+          <Ref> { banana-peel-mod.egg }
+        }
+      }
+      <VertexRef> {
+        74
+        <Scalar> membership { 0.0199999995529652 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        1 31 46
+        <Scalar> membership { 0.310000002384186 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        8 9 48 49 58 84
+        <Scalar> membership { 0.389999985694885 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        10 33
+        <Scalar> membership { 0.490000009536743 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        38
+        <Scalar> membership { 0.620000004768372 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        0 40 47 57
+        <Scalar> membership { 0.680000007152557 }
+        <Ref> { banana-peel-mod.egg }
+      }
+    }
+    <Joint> joint_innerE {
+      <Transform> {
+        <Matrix4> {
+          0.346955991655906 -0.936605935543126 0.0488972962809473 0
+          0.927440958909828 0.350384996256243 0.130705990365154 0
+          -0.139552981663642 2.52359351225248e-09 0.99021494847412 0
+          0.121846999528145 0.0220292971554589 0.170948990502379 1
+        }
+      }
+      <DefaultPose> {
+        <Matrix4> {
+          0.346956014633179 -0.936605989933014 0.0488972999155521 0
+          0.927441000938416 0.350385010242462 0.130705997347832 0
+          -0.139552995562553 6.22648210768517e-10 0.990215003490448 0
+          0.121847003698349 0.0220292992889881 0.170948997139931 1
+        }
+      }
+      <Joint> joint_outerE {
+        <Transform> {
+          <Matrix4> {
+            1.00000001034009 6.03731705340477e-09 3.48749441131391e-09 0
+            2.63569095906163e-08 0.982002040848776 0.188873011384398 0
+            -9.3045794472002e-09 -0.188873012695999 0.982001998068677 0
+            -0.00479324234089992 0.771358055243684 -0.109204005923571 1
+          }
+        }
+        <DefaultPose> {
+          <Matrix4> {
+            1 0 0 0
+            0 0.982002019882202 0.188872992992401 0
+            0 -0.188872992992401 0.982002019882202 0
+            -0.00479325000196695 0.771358013153076 -0.10920400172472 1
+          }
+        }
+        <VertexRef> {
+          76
+          <Scalar> membership { 0.529999971389771 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          15
+          <Scalar> membership { 0.550000011920929 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          36
+          <Scalar> membership { 0.589999973773956 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          28
+          <Scalar> membership { 0.980000019073486 }
+          <Ref> { banana-peel-mod.egg }
+        }
+        <VertexRef> {
+          27 29 50
+          <Scalar> membership { 1 }
+          <Ref> { banana-peel-mod.egg }
+        }
+      }
+      <VertexRef> {
+        28
+        <Scalar> membership { 0.0199999995529652 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        14 42
+        <Scalar> membership { 0.319999992847443 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        3 70 75
+        <Scalar> membership { 0.349999994039536 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        4 35
+        <Scalar> membership { 0.360000014305115 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        36
+        <Scalar> membership { 0.409999996423721 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        13 43 67
+        <Scalar> membership { 0.430000007152557 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        15
+        <Scalar> membership { 0.449999988079071 }
+        <Ref> { banana-peel-mod.egg }
+      }
+      <VertexRef> {
+        76
+        <Scalar> membership { 0.469999998807907 }
+        <Ref> { banana-peel-mod.egg }
+      }
+    }
+    <VertexRef> {
+      24 25 26 51 52 53 54 55 56 60 61 62 63 64 65 66 68 69 81 82 83
+      <Ref> { banana-peel-mod.egg }
+    }
+  }
+}

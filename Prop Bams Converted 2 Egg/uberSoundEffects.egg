@@ -1,0 +1,79 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\uberSoundEffects.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\uberSoundEffects.bam'"
+}
+<VertexPool> uberSoundEffects.egg {
+  <Vertex> 0 {
+    -0.5 0 0.5
+    <UV> { 0.0078125 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 1 {
+    -0.5 0 -0.5
+    <UV> { 0.0078125 0.015625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 2 {
+    0.5 0 0.5
+    <UV> { 0.4921875 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 3 {
+    0.5 0 -0.5
+    <UV> { 0.4921875 0.015625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 4 {
+    -0.5 0 0.5
+    <UV> { 0.507812976837158 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 5 {
+    -0.5 0 -0.5
+    <UV> { 0.507812976837158 0.515625 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 6 {
+    0.5 0 0.5
+    <UV> { 0.742187976837158 0.984375 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 7 {
+    0.5 0 -0.5
+    <UV> { 0.742187976837158 0.515625 }
+    <RGBA> { 1 1 1 1 }
+  }
+}
+<Group> {
+  <Group> {
+    <Switch> { 1 }
+    <Scalar> fps { 2 }
+    <Group> {
+      <Group> Circle {
+        <Scalar> alpha { dual }
+        <Polygon> {
+          <BFace> { 1 }
+          <VertexRef> { 0 1 2 <Ref> { uberSoundEffects.egg } }
+        }
+        <Polygon> {
+          <BFace> { 1 }
+          <VertexRef> { 2 1 3 <Ref> { uberSoundEffects.egg } }
+        }
+      }
+    }
+    <Group> {
+      <Group> break {
+        <Scalar> alpha { dual }
+        <Polygon> {
+          <BFace> { 1 }
+          <VertexRef> { 4 5 6 <Ref> { uberSoundEffects.egg } }
+        }
+        <Polygon> {
+          <BFace> { 1 }
+          <VertexRef> { 6 5 7 <Ref> { uberSoundEffects.egg } }
+        }
+      }
+    }
+  }
+}

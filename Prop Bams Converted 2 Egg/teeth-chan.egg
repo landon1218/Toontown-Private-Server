@@ -1,0 +1,40 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\teeth-chan.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\teeth-chan.bam'"
+}
+<Table> {
+  <Bundle> teeth {
+    <Table> "<skeleton>" {
+      <Table> teeth {
+        <Xfm$Anim_S$> xform {
+          <Scalar> fps { 24 }
+        }
+        <Table> joint_upper_con {
+          <Xfm$Anim_S$> xform {
+            <Scalar> fps { 24 }
+            <S$Anim> h {
+              <V> {
+                -0 -0 -0
+              }
+            }
+            <S$Anim> p {
+              <V> {
+                0.114592 35.0487 0.101864
+              }
+            }
+            <S$Anim> r {
+              <V> {
+                -0 -0 -0
+              }
+            }
+            <S$Anim> y { <V> { -0.125005006790161 } }
+            <S$Anim> z { <V> { 0.0636740028858185 } }
+          }
+        }
+      }
+    }
+    <Table> morph {
+    }
+  }
+}

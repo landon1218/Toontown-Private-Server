@@ -1,0 +1,36 @@
+Panda version : 1.11.0
+Build date    : Jan 11 2023 20:21:13
+Compiler      : MSC v.1934 64 bit (AMD64)
+Distributor   : makepanda
+--- explicitly set prc values (texture/GL related) ---
+prc load-display                   = pandagl  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc framebuffer-hardware           = #t  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc framebuffer-software           = #f  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc depth-bits                     = 1  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc color-bits                     = 1 1 1  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc alpha-bits                     = 0  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc stencil-bits                   = 0  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc use-movietexture               = #t  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc model-cache-dir                = $USER_APPDATA/Panda3D-1.11  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc model-cache-textures           = #f  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc basic-shaders-only             = #f  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+prc texture-path                   = /b/open-toontown-develop/resources  [/b/Panda3D-1.11.0-x64/etc/Config.prc]
+
+[A] bare blah card from suit-particles.bam
+  texture name      : tutorial_suits_palette_1amlc_1
+  texture file      : /b/open-toontown-develop/resources/phase_3.5/maps/tutorial_suits_palette_1amlc_1.png
+  format/components : 7 / 3
+  ALPHA CHANNEL     : MISSING after load  <-- problem!
+
+[B] vanilla ParticleEffect + fingerwag.ptf + setFromNode (no fix)
+
+[C] BattleParticles.createParticleEffect + setEffectTexture (game path)
+  ok (ParticleTransparencyFix active)
+
+[D] minimal hand-built point sprite (engine-level test)
+  ok
+
+GSG driver    : NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2
+GL version    : 4.6.0 NVIDIA 596.36
+shader gen    : True
+screenshot    : screenshots/fx_diag.png

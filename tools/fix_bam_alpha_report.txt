@@ -1,0 +1,5 @@
+Panda version: 1.11.0
+Scanning 3987 bam files under B:\open-toontown-develop\resources ...
+
+=== 0 bam(s) need their texture header upgraded to RGBA ===
+Nothing to fix.

@@ -1,0 +1,603 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\half-windsor.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\half-windsor.bam'"
+}
+<VertexPool> half-windsor.egg {
+  <Vertex> 0 {
+    -0.107531003654003 0.0129356998950243 0.325439989566803
+    <UV> { 0.508477568626404 0.961212515830994 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 1 {
+    -0.127171993255615 5.60358669188243e-11 0.31674998998642
+    <UV> { 0.51700234413147 0.955781817436218 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 2 {
+    -0.126991003751755 0.0129356998950243 0.325078010559082
+    <UV> { 0.516923785209656 0.960986137390137 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 3 {
+    -0.0854917988181114 0.0129356998950243 0.347431987524033
+    <UV> { 0.498911827802658 0.974958837032318 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 4 {
+    -0.0804684981703758 4.45742505406077e-11 0.335215002298355
+    <UV> { 0.496731579303741 0.967321991920471 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 5 {
+    -0.0920540019869804 0.0129356998950243 0.334762990474701
+    <UV> { 0.501760005950928 0.967039108276367 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 6 {
+    -0.184737995266914 1.81238340307699e-11 0.362004995346069
+    <UV> { 0.541987240314484 0.984066426753998 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 7 {
+    -0.17315199971199 1.69871564731361e-11 0.362004995346069
+    <UV> { 0.536958813667297 0.984066426753998 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 8 {
+    -0.176047995686531 0.00749767990782857 0.354402005672455
+    <UV> { 0.53821587562561 0.979314744472504 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 9 {
+    -0.0813283026218414 0.0129356998950243 0.35358801484108
+    <UV> { 0.497104734182358 0.978805422782898 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 10 {
+    -0.0988423004746437 0.0195246990770102 0.347342997789383
+    <UV> { 0.50470632314682 0.974902153015137 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 11 {
+    -0.0921898037195206 0.0129356998950243 0.354674994945526
+    <UV> { 0.501818954944611 0.979484379291534 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 12 {
+    -0.11812099814415 5.20477203003189e-11 0.0158907994627953
+    <UV> { 0.513073921203613 0.767744719982147 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 13 {
+    -0.228907003998756 0.00749767990782857 0.102058000862598
+    <UV> { 0.561157941818237 0.821598887443542 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 14 {
+    -0.127534002065659 5.61953053535014e-11 0.113642998039722
+    <UV> { 0.517159461975098 0.828839898109436 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 15 {
+    -0.133689001202583 5.89072193801776e-11 0.184604004025459
+    <UV> { 0.519830763339996 0.87319016456604 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 16 {
+    -0.21442499756813 0.00749767990782857 0.177362993359566
+    <UV> { 0.554872453212738 0.868664622306824 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 17 {
+    -0.134774997830391 5.93861140818497e-11 0.257737994194031
+    <UV> { 0.52030223608017 0.918898463249207 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 18 {
+    -0.187634006142616 0.00749767990782857 0.25628799200058
+    <UV> { 0.543244302272797 0.917993307113647 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 19 {
+    -0.130793005228043 5.76312712829985e-11 0.313492000102997
+    <UV> { 0.518573701381683 0.953745365142822 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 20 {
+    -0.158669993281364 6.99149557692458e-11 0.317113012075424
+    <UV> { 0.530673325061798 0.956008017063141 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 21 {
+    -0.14292100071907 6.29752291980701e-11 0.316929996013641
+    <UV> { 0.523837804794312 0.955894768238068 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 22 {
+    -0.146450996398926 0.0129356998950243 0.324714988470078
+    <UV> { 0.525369942188263 0.960759937763214 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 23 {
+    -0.154326006770134 0.0129356998950243 0.324804991483688
+    <UV> { 0.528787672519684 0.960816442966461 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 24 {
+    -0.157583996653557 0.0129356998950243 0.325168013572693
+    <UV> { 0.530201852321625 0.961042582988739 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 25 {
+    -0.149981006979942 0.0195246990770102 0.332500010728836
+    <UV> { 0.526901960372925 0.965624868869781 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 26 {
+    -0.165187001228333 1.62057936514692e-11 0.317835003137589
+    <UV> { 0.533501803874969 0.95646059513092 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 27 {
+    -0.17315199971199 1.69871564731361e-11 0.331595003604889
+    <UV> { 0.536958813667297 0.965059101581573 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 28 {
+    -0.161567002534866 0.0129356998950243 0.332047998905182
+    <UV> { 0.531930387020111 0.965341985225677 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 29 {
+    -0.16559399664402 0.0129356998950243 0.34689000248909
+    <UV> { 0.533678531646729 0.974619507789612 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 30 {
+    -0.0956742987036705 4.21567780684029e-11 0.316386997699738
+    <UV> { 0.503331303596497 0.955555438995361 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 31 {
+    -0.0996567979454994 0.0129356998950243 0.325347006320953
+    <UV> { 0.505059838294983 0.961155831813812 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 32 {
+    -0.178945004940033 1.7555495251953e-11 0.346799999475479
+    <UV> { 0.539473056793213 0.974562764167786 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 33 {
+    -0.16414600610733 0.0129356998950243 0.350692003965378
+    <UV> { 0.533049941062927 0.976995348930359 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 34 {
+    -0.0721414983272552 3.9961648573561e-11 0.347525000572205
+    <UV> { 0.493117421865463 0.975015342235565 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 35 {
+    -0.0638144984841347 3.53490500759612e-11 0.359831988811493
+    <UV> { 0.489503294229507 0.982708930969238 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 36 {
+    -0.156498000025749 6.89575202494908e-11 0.362729996442795
+    <UV> { 0.529730498790741 0.984519004821777 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 37 {
+    -0.154370993375778 0.0129356998950243 0.354855000972748
+    <UV> { 0.52880734205246 0.979597628116608 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 38 {
+    -0.125815004110336 0.0129356998950243 0.354582011699677
+    <UV> { 0.516413033008575 0.979427695274353 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 39 {
+    -0.126085996627808 5.55573330396353e-11 0.362004995346069
+    <UV> { 0.516530990600586 0.984066426753998 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 40 {
+    -0.101965002715588 0.0129356998950243 0.355035006999969
+    <UV> { 0.506061673164368 0.979710578918457 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 41 {
+    -0.105088002979755 4.63047274135153e-11 0.362729996442795
+    <UV> { 0.507416903972626 0.984519004821777 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 42 {
+    -0.085537001490593 3.76900975707084e-11 0.362004995346069
+    <UV> { 0.498931467533112 0.984066426753998 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 43 {
+    -0.126809999346733 0.0195246990770102 0.333404988050461
+    <UV> { 0.516845226287842 0.96619039773941 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 44 {
+    -0.103638999164104 0.0195246990770102 0.334309995174408
+    <UV> { 0.506788313388824 0.966756224632263 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 45 {
+    -0.152244001626968 0.0195246990770102 0.346980005502701
+    <UV> { 0.527884185314178 0.974675953388214 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 46 {
+    -0.125542998313904 0.0195246990770102 0.347162991762161
+    <UV> { 0.516295194625854 0.974789142608643 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 47 {
+    -0.0261617992073298 0.00749767990782857 0.125228002667427
+    <UV> { 0.473160922527313 0.83608067035675 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 48 {
+    -0.0529530011117458 0.00749767990782857 0.191844999790192
+    <UV> { 0.484789073467255 0.877715706825256 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 49 {
+    -0.0819168016314507 0.00749767990782857 0.259184986352921
+    <UV> { 0.497360169887543 0.919803619384766 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 50 {
+    -0.102914996445179 4.53476596551372e-11 0.309870004653931
+    <UV> { 0.506474077701569 0.951482474803925 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 51 {
+    -0.111423000693321 4.90965046395786e-11 0.31657001376152
+    <UV> { 0.510166823863983 0.95566862821579 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 52 {
+    -0.162698000669479 0.0129356998950243 0.354492008686066
+    <UV> { 0.532421469688416 0.979371190071106 }
+    <RGBA> { 1 1 1 1 }
+  }
+}
+<Group> half-windsor {
+  <Dart> { structured }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 0 1 2 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 3 4 5 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 6 7 8 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 9 10 11 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 12 13 14 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 14 13 15 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 13 16 15 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 15 16 17 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 16 18 17 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 17 18 19 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 1 20 21 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 21 20 22 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 22 20 23 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 23 20 24 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 22 23 25 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 25 23 24 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 26 27 28 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 28 27 29 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 1 21 2 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 2 21 22 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 4 30 5 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 5 30 31 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 27 32 29 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 29 32 33 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 4 3 34 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 34 3 35 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 33 32 8 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 8 32 6 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 7 36 37 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 37 36 38 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 36 39 38 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 38 39 40 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 39 41 40 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 40 41 11 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 41 42 11 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 11 42 9 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 22 25 2 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 2 25 43 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 2 43 0 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 0 43 44 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 25 45 43 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 43 45 46 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 43 46 44 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 44 46 10 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 12 14 47 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 47 14 15 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 47 15 48 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 48 15 17 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 48 17 49 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 49 17 19 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 49 19 50 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 50 19 51 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 50 51 30 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 30 51 31 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 20 26 24 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 24 26 28 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 24 28 25 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 25 28 29 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 25 29 45 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 45 29 33 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 45 33 52 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 52 33 8 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 42 35 9 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 9 35 3 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 9 3 10 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 10 3 5 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 10 5 44 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 44 5 31 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 44 31 0 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 0 31 51 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 0 51 1 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 1 51 19 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 1 19 20 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 20 19 18 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 8 7 52 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 52 7 37 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 52 37 45 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 45 37 38 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 45 38 46 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 46 38 40 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 46 40 10 <Ref> { half-windsor.egg } }
+  }
+  <Polygon> {
+    <BFace> { 1 }
+    <VertexRef> { 10 40 11 <Ref> { half-windsor.egg } }
+  }
+}

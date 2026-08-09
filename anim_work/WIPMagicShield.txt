@@ -1,0 +1,6 @@
+WIP Shield MAGIC
+B:\open-toontown-develop\resources\phase_5\maps\wooden_shield_texture.png  -model texture
+B:\open-toontown-develop\resources\phase_5\models\props\wooden_shield.bam - model bam static
+B:\open-toontown-develop\resources\phase_3.5\maps\shield_inventory.png - inventory icon
+
+

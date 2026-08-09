@@ -1,0 +1,29 @@
+In Blender 2.92:
+
+Put your 3D cursor near the bottle rocket fuse, or just add it anywhere first.
+Press Shift + A
+Go to Empty
+Choose Plain Axes
+
+You’ll see a little red/green/blue cross. That is your attachment marker.
+
+Then:
+
+Rename the Empty to:
+joint_attachEmitter
+Move it to the exact spot where the fuse sparks should come from.
+Parent it to the bottle rocket:
+Select the Empty first.
+Shift-select the rocket/root object second.
+Press Ctrl + P
+Choose Object — Keep Transform
+
+After that, move or scrub the rocket animation. If the little cross stays stuck to the fuse, you placed it correctly.
+
+For now, use Plain Axes every time you need an invisible marker like:
+
+joint_attachEmitter
+joint_trailEmitter
+joint_explosionEmitter
+
+Do not use Cube, Sphere, Image, or Arrows for this yet. Plain Axes is perfect because it is clean, tiny, and meant for this exact kind of invisible attachment point.

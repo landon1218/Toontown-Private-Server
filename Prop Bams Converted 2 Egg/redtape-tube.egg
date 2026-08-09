@@ -1,0 +1,172 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\redtape-tube.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\redtape-tube.bam'"
+}
+<VertexPool> redtape-tube.egg {
+  <Vertex> 0 {
+    -0.990000009536743 4.91697016435921e-10 0.399675011634827
+    <UV> { 0.812539219856262 0.0964809432625771 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 1 {
+    -5.29796984061193e-10 4.91697016435921e-10 0.399675011634827
+    <UV> { 0.83986359834671 0.0820313021540642 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 2 {
+    -0.495000004768372 -0.850870013237 0.399675011634827
+    <UV> { 0.826201498508453 0.0959343910217285 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 3 {
+    0.495000004768372 -0.850870013237 0.399675011634827
+    <UV> { 0.853525757789612 0.0959339588880539 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 4 {
+    -0.990000009536743 4.91697016435921e-10 3.24990010261536
+    <UV> { 0.812539339065552 0.177423685789108 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 5 {
+    -0.495000004768372 -0.850870013237 3.24990010261536
+    <UV> { 0.826201498508453 0.177503645420074 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 6 {
+    -7.3955397361658e-10 4.91697016435921e-10 3.24990010261536
+    <UV> { 0.839863717556 0.191405862569809 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 7 {
+    0.495000004768372 -0.850870013237 3.24990010261536
+    <UV> { 0.853525876998901 0.1775032132864 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 8 {
+    0.990000009536743 7.05088043506663e-10 3.24990010261536
+    <UV> { 0.867187976837158 0.177422821521759 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 9 {
+    0.990000009536743 7.05088043506663e-10 0.399675011634827
+    <UV> { 0.867187917232513 0.0960139110684395 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 10 {
+    0.990000009536743 7.05088043506663e-10 0.399675011634827
+    <UV> { 0.757812976837158 0.0960144549608231 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 11 {
+    -5.29796984061193e-10 4.91697016435921e-10 0.399675011634827
+    <UV> { 0.785137414932251 0.0820313021540642 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 12 {
+    0.495000004768372 0.850870013237 0.399675011634827
+    <UV> { 0.77147513628006 0.0959342867136002 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 13 {
+    -0.495000004768372 0.850870013237 0.399675011634827
+    <UV> { 0.798799514770508 0.0959340631961823 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 14 {
+    0.495000004768372 0.850870013237 3.24990010261536
+    <UV> { 0.771475255489349 0.177503541111946 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 15 {
+    -0.495000004768372 0.850870013237 3.24990010261536
+    <UV> { 0.798799514770508 0.177503317594528 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 16 {
+    0.990000009536743 7.05088043506663e-10 3.24990010261536
+    <UV> { 0.757812976837158 0.177423357963562 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+  <Vertex> 17 {
+    -7.3955397361658e-10 4.91697016435921e-10 3.24990010261536
+    <UV> { 0.785137414932251 0.191405862569809 }
+    <RGBA> { 0.5 0.5 0.5 1 }
+  }
+}
+<Group> redtape-tube {
+  <Dart> { structured }
+  <Polygon> {
+    <VertexRef> { 0 1 2 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 2 1 3 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 4 5 6 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 6 5 7 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 6 7 8 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 8 7 9 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 1 9 3 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 3 9 7 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 3 7 2 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 2 7 5 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 2 5 0 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 0 5 4 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 10 11 12 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 12 11 13 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 12 13 14 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 14 13 15 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 10 12 16 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 16 12 14 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 16 14 17 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 17 14 15 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 17 15 4 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 4 15 13 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 4 13 0 <Ref> { redtape-tube.egg } }
+  }
+  <Polygon> {
+    <VertexRef> { 0 13 11 <Ref> { redtape-tube.egg } }
+  }
+}

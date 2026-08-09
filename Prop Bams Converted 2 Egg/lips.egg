@@ -1,0 +1,40 @@
+<CoordinateSystem> { Z-Up }
+
+<Comment> {
+  "bam2egg -o 'B:\open-toontown-develop\anim_work\Phase5Bams\lips.egg' 'B:\open-toontown-develop\anim_work\Phase5Bams\lips.bam'"
+}
+<VertexPool> lips.egg {
+  <Vertex> 0 {
+    -0.243405997753143 0.0471450015902519 2.86640000343323
+    <UV> { 0.867187976837158 0.492188006639481 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 1 {
+    -0.2464369982481 0.0475315004587173 3.16633009910583
+    <UV> { 0.867187976837158 0.710937976837158 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 2 {
+    0.256087988615036 0.0674652010202408 2.87140011787415
+    <UV> { 0.632812976837158 0.492188006639481 }
+    <RGBA> { 1 1 1 1 }
+  }
+  <Vertex> 3 {
+    0.25305500626564 0.0678516998887062 3.17135000228882
+    <UV> { 0.632812976837158 0.710937976837158 }
+    <RGBA> { 1 1 1 1 }
+  }
+}
+<Group> lips {
+  <Dart> { structured }
+  <Polygon> {
+    <Scalar> alpha { dual }
+    <BFace> { 1 }
+    <VertexRef> { 0 1 2 <Ref> { lips.egg } }
+  }
+  <Polygon> {
+    <Scalar> alpha { dual }
+    <BFace> { 1 }
+    <VertexRef> { 2 1 3 <Ref> { lips.egg } }
+  }
+}

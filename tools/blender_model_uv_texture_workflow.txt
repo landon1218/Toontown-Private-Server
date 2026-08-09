@@ -1,0 +1,363 @@
+Blender 2.92: Full Model + UV Texture Workflow
+================================================
+
+This guide explains the basic process for creating a new model in Blender, combining separate parts into one mesh/object, applying rotation and scale, creating a Smart UV unwrap, making a texture PNG, saving it, and attaching it back to the model through the shader nodes.
+
+
+1. Create the model parts
+-------------------------
+
+You can build your model out of multiple separate parts first.
+
+Example:
+
+- Rocket body
+- Rocket cone
+- Stick
+- Fuse
+- Decorations
+
+It is completely okay for these to start as separate objects while you are modeling.
+
+Common objects:
+
+- Shift + A > Mesh > Cylinder
+- Shift + A > Mesh > Cube
+- Shift + A > Mesh > UV Sphere
+- Shift + A > Curve > Bezier
+
+For things like a fuse, rope, cord, or bendy handle, a Bezier curve is often easiest.
+
+
+2. Convert curves to mesh before joining
+----------------------------------------
+
+If part of your model is a Bezier curve, like a fuse, it will not appear in the UV map as normal mesh geometry until you convert it.
+
+To convert a curve to mesh:
+
+1. Go to Object Mode.
+2. Select the curve object.
+3. Make sure it has thickness:
+   - Curve Data Properties > Geometry > Bevel Depth
+   - Turn on Fill Caps if you want the ends closed.
+4. Right-click the curve.
+5. Choose Convert To > Mesh.
+
+Now the curve is real mesh geometry and can be UV unwrapped.
+
+
+3. Join all parts into one object
+---------------------------------
+
+Once your model parts are finished, join them together.
+
+1. Go to Object Mode.
+2. Select every part of the model.
+3. Select the main/root object last.
+   - The last selected object becomes the active object.
+4. Press Ctrl + J.
+
+Now all selected parts are joined into one Blender object.
+
+Important:
+Joining objects does not always mean every vertex is physically welded together. It means Blender treats them as one object. For most game props, this is exactly what you want.
+
+Example:
+A rocket body, fuse, cone, and stick can all be one object while still being separate mesh islands.
+
+
+4. Optional: merge vertices if needed
+-------------------------------------
+
+Only do this if you truly need parts to be physically connected.
+
+To merge vertices:
+
+1. Enter Edit Mode.
+2. Select the vertices you want to merge.
+3. Press M.
+4. Choose one of the merge options.
+
+Useful options:
+
+- M > At Center
+- M > By Distance
+
+For most Toontown-style or game prop models, you usually do not need to merge every part together. Keeping parts as separate mesh islands is usually cleaner.
+
+
+5. Apply rotation and scale
+---------------------------
+
+Before UV unwrapping or exporting, apply the model's rotation and scale.
+
+1. Go to Object Mode.
+2. Select the joined model.
+3. Press Ctrl + A.
+4. Choose Rotation & Scale.
+
+This locks in the current rotation and scale as the model's new default transform.
+
+Why this matters:
+
+- Prevents weird UV stretching.
+- Prevents export scale problems.
+- Helps the model behave correctly in game.
+- Helps textures display more predictably.
+
+
+6. Create the Smart UV unwrap
+-----------------------------
+
+Now unwrap the model.
+
+1. Select the joined model.
+2. Press Tab to enter Edit Mode.
+3. Press A to select all faces.
+4. Press U.
+5. Choose Smart UV Project.
+
+Good starting settings:
+
+- Angle Limit: 66 degrees
+- Island Margin: 0.03
+- Area Weight: 0.0
+- Correct Aspect: On
+- Scale to Bounds: On
+
+Click OK.
+
+Your UV islands should now appear in the UV editor.
+
+If a part does not appear in the UV map, check that:
+
+- It is actually joined into the main object.
+- It is a mesh, not still a curve.
+- You selected all faces in Edit Mode before unwrapping.
+
+
+7. Export the UV layout
+-----------------------
+
+The UV layout is a guide image that you can paint over in an image editor.
+
+1. Go to the UV Editing workspace.
+2. Make sure your model is in Edit Mode.
+3. Press A to select all faces.
+4. In the UV editor, go to UV > Export UV Layout.
+5. Choose a size, such as:
+   - 256x256 for very small/simple props
+   - 512x512 for most simple props
+   - 1024x1024 for more detailed props
+6. Save the file as something like:
+
+   rocket_uv_layout.png
+
+This PNG is just a guide. It shows where the model's faces are on the texture.
+
+
+8. Create and paint the texture PNG
+-----------------------------------
+
+Open the exported UV layout PNG in an image editor like Paint.NET, Krita, Photoshop, or GIMP.
+
+Recommended workflow:
+
+1. Open the UV layout image.
+2. Add a new layer underneath the UV lines.
+3. Paint your texture colors on the lower layer.
+4. Use the UV lines as a guide.
+5. Hide or delete the UV wireframe layer before saving the final texture, unless you want the black UV lines to appear on the model.
+
+Save the painted texture as a PNG.
+
+Example:
+
+rocket_texture.png
+
+Important:
+The UV layout PNG and the final texture PNG are not the same thing.
+
+- rocket_uv_layout.png = guide for painting
+- rocket_texture.png = actual texture used by the model
+
+
+9. Save the texture somewhere safe
+----------------------------------
+
+Blender does not automatically save new images as external PNG files unless you tell it to.
+
+If you created a new image inside Blender:
+
+1. Go to the Image Editor or UV Editor.
+2. Choose Image > Save As.
+3. Pick a folder.
+4. Save it as a PNG.
+
+Good folder examples:
+
+Simple project folder:
+
+rocket.blend
+rocket_texture.png
+rocket_uv_layout.png
+
+Toontown/Panda3D-style resource layout example:
+
+resources/phase_3.5/models/props/rocket.bam
+resources/phase_3.5/maps/rocket_texture.png
+
+The texture needs to be saved as a real external PNG if you want the exported model to find it later.
+
+
+10. Add a material to the model
+-------------------------------
+
+Back in Blender:
+
+1. Select the model.
+2. Go to the Material Properties tab.
+3. Click New to create a new material.
+4. Rename it something clear, like:
+
+   rocket_material
+
+5. Make sure Use Nodes is enabled.
+
+
+11. Add the texture image to the shader
+---------------------------------------
+
+Go to the Shading workspace.
+
+You should see a Principled BSDF shader connected to Material Output.
+
+Now add the texture:
+
+1. Press Shift + A.
+2. Choose Texture > Image Texture.
+3. Click Open on the Image Texture node.
+4. Select your painted PNG, such as:
+
+   rocket_texture.png
+
+5. Connect the nodes like this:
+
+   Image Texture Color -> Principled BSDF Base Color
+
+The material should now use your PNG texture.
+
+
+12. View the texture on the model
+---------------------------------
+
+To see the texture in the viewport:
+
+1. Switch to Material Preview mode.
+2. Or switch to Rendered View.
+
+If the model still looks gray:
+
+- Make sure the Image Texture node is connected to Base Color.
+- Make sure the material is assigned to the model.
+- Make sure you are not in Solid View.
+- Make sure the texture PNG was actually saved and loaded.
+- Make sure the faces have UVs.
+
+
+13. Assign the material to all faces
+------------------------------------
+
+If some faces are not showing the texture:
+
+1. Select the model.
+2. Press Tab to enter Edit Mode.
+3. Press A to select all faces.
+4. Go to Material Properties.
+5. Select your material.
+6. Click Assign.
+
+Now every selected face uses that material.
+
+
+14. Save the Blender file
+-------------------------
+
+After setting up the texture:
+
+1. Press Ctrl + S.
+2. Save the .blend file.
+
+Remember:
+Saving the .blend does not always mean your texture PNG is safely saved externally. Always use Image > Save As for new texture images.
+
+
+15. Final workflow summary
+--------------------------
+
+The full process is:
+
+1. Create separate model parts.
+2. Convert any curves to mesh.
+3. Select all parts.
+4. Press Ctrl + J to join them into one object.
+5. Press Ctrl + A > Rotation & Scale.
+6. Enter Edit Mode.
+7. Press A to select all faces.
+8. Press U > Smart UV Project.
+9. Export UV Layout.
+10. Paint the texture PNG in an image editor.
+11. Save the texture PNG externally.
+12. Add a material in Blender.
+13. Add an Image Texture node.
+14. Open the saved PNG.
+15. Connect Image Texture Color to Principled BSDF Base Color.
+16. Assign the material to all faces.
+17. Save the .blend file.
+18. Export the model for the game.
+
+
+16. Common problems and fixes
+-----------------------------
+
+Problem:
+The fuse does not show in the UV map.
+
+Fix:
+The fuse is probably still a Bezier curve. Convert it to mesh, join it with the model, then redo Smart UV Project.
+
+
+Problem:
+The texture is not visible.
+
+Fix:
+Switch to Material Preview and make sure the Image Texture node is connected to Base Color.
+
+
+Problem:
+The model is gray in Blender.
+
+Fix:
+The material may not be assigned, or the shader node may not be connected correctly.
+
+
+Problem:
+The model is white or gray in game.
+
+Fix:
+The exported model cannot find the PNG texture. Put the texture in the correct resource folder and make sure the model references it correctly.
+
+
+Problem:
+The UV looks stretched.
+
+Fix:
+Go to Object Mode, select the model, press Ctrl + A, and apply Rotation & Scale. Then unwrap again.
+
+
+Problem:
+The model is joined, but the parts are not physically connected.
+
+Fix:
+This is normal. Joined objects can still have separate mesh islands. Only merge vertices if you need a seamless connected surface.
